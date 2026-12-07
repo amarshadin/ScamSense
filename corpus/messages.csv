@@ -1,0 +1,927 @@
+message_id,channel,sender,text,label,family
+M0001,email,exams@college.edu.in,"Subject: Revaluation window
+Applications for revaluation are open till 10-Nov. Apply through the student portal. Fee details are available on the notice board.",safe,exam_result_genuine
+M0002,sms,hello@trendywatch-outlet.com,"Get personal loan up to Rs.111,876 at lowest interest. Minimal documents, quick approval. Apply http://growfollowers.app/deal Unsubscribe anytime.",spam,loan_offer_promo
+M0003,sms,promo@mega-deals-hub.store,"MEGA SALE! Flat 50% OFF on protein supplements. Hurry, offer ends tonight! Shop now http://growfollowers.app/deal To unsubscribe click here.",spam,flash_sale
+M0004,email,support@instagram-secure-mail.com,"Subject: Copyright violation on your account
+Your Instagram account will be deleted within 48 hours for copyright infringement. If you think this is a mistake, submit an appeal and verify your login at https://t.ly/UAPBNy",phishing,account_verify_social
+M0005,email,offers@shoppers-paradise.net,"Subject: Clearance sale on sunglasses!
+Factory outlet prices, 80% off MRP. Cash on delivery available. Stock is limited, order now at www.quickcash-loans.in/offer. T&C apply.",spam,electronics_clearance
+M0006,sms,university.alerts25@gmail.com,Traffic e-challan of Rs 23 issued for your vehicle. Pay within 48 hours to avoid court case: http://uidai-help.site/verify,phishing,fastag_traffic_fine
+M0007,sms,VK-OFFERS,"Recharge with INR 50 and get extra 2GB data daily for 28 days! Hurry, limited period offer. SMS STOP to 56161.",spam,recharge_offer_bulk
+M0008,sms,JM-SALEZZ,Hundreds of verified profiles from your community. Upgrade to premium at 50% off today. T&C apply.,spam,matrimony_promo
+M0009,email,microsoft365.alerts54@gmail.com,"Subject: Quick favour
+Are you at your desk? I need you to process an urgent wire transfer of Rs 33,241 to a new vendor today. I will explain later, don't call me, reply here only.",phishing,ceo_gift_card
+M0010,sms,AD-DEALZZ,Admissions open for GATE / CAT coaching in Hubballi. Scholarship test on Sunday. Call +91 9199856722 T&C apply.,spam,coaching_promo
+M0011,sms,VM-HDFCBK,"Your credit card statement is generated. Total due Rs 12,239, minimum due ₹35, due date 20-May. Pay via net banking or the HDFC Bank app.",safe,loan_emi_reminder_genuine
+M0012,sms,+91 7755608870,"Dear user, a refund of INR 7,701 is pending. Kindly reply with the 6 digit OTP to receive it in your account",phishing,otp_harvest_call
+M0013,email,news@fitlife-supplements.com,"Subject: Rank your website on page 1 of Google
+Hello, I was checking your website and noticed it is not ranking well. We offer affordable SEO packages starting at ₹41 per month. Reply for a free audit.",spam,seo_services
+M0014,email,support@google-secure-mail.com,"Subject: Double your Bitcoin in 24 hours
+Send any amount of BTC to our wallet and we will return double the amount instantly. Limited time event. Connect your wallet at http://127.178.73.28/google/kyc",phishing,crypto_doubling
+M0015,email,noreply@delhivery-service.support,"Subject: Delivery failed - shipment EZ184762023IN
+We attempted to deliver your package today. Download the attached shipping label (label_EZ184762023IN.html), print it and bring it to the nearest office. A redelivery fee of Rs.15.00 applies.",phishing,delivery_email_attach
+M0016,sms,+91 6498962324,"Your instant loan of Rs.497,464 is approved without documents. Pay one time processing charge INR 44 to +91 6498962324 and get money in 10 minutes",phishing,loan_preapproved_fee
+M0017,email,VK-OFFERS,"Subject: Beauty box of the month
+Get 6 premium products worth Rs.17,876 for just Rs.66. Subscribe now at http://bestloanoffers.in/join.",spam,cosmetics_sample
+M0018,sms,+91 7194726085,"Society maintenance for this month is Rs 15,396. Please pay to the secretary by 17-Aug. Thank you.",safe,society_notice
+M0019,sms,VM-BLUDRT,Your shipment RN468726984IN from Flipkart has been delivered. Thank you for choosing Blue Dart.,safe,courier_update
+M0020,email,+91 7371255616,"Subject: National scholarship selected
+Dear student, you are selected for a scholarship of INR 7,330. Pay a verification fee of ₹95 and submit your bank login details at bescom-help.xyz/verify to receive the amount.",phishing,scholarship_fee
+M0021,sms,+91 6940048675,"Your SBI card reward points of Rs 5,915 will expire today. Tell us the OTP sent to your mobile to redeem them",phishing,otp_harvest_call
+M0022,email,support@uidai-secure-mail.com,"Subject: Hall ticket blocked
+Your hall ticket has been blocked by the university. Verify your student login and pay penalty of Rs.93.00 at verify-parivahan-32.xyz/claim within 12 hours.",phishing,vtu_exam_fee
+M0023,sms,VM-SBIINB,936439 is the verification code for your LinkedIn account. Don't share this code with anyone.,safe,otp_genuine
+M0024,email,promo@mega-deals-hub.store,"Subject: Welcome bonus 300% on first deposit
+Play online casino and sports betting with instant withdrawal. Join today and get free spins at https://luxeperfume-sale.com/offer. 18+ only. T&C apply.",spam,casino_betting
+M0025,email,promo@mega-deals-hub.store,"Subject: FREE masterclass on stock trading
+Learn the strategy that made me a crorepati. Seats are filling fast. Save your seat: https://vastu-remedies.in/deal. SMS STOP to 56161.",spam,webinar_course_promo
+M0026,email,hello@trendywatch-outlet.com,"Subject: Your exclusive coupon inside
+Use code SAVE60 at checkout to get 60% off on protein supplements. Valid till Sunday. Shop now: http://shoppers-paradise.net/offer. Unsubscribe anytime.",spam,newsletter_marketing
+M0027,sms,VM-BLUDRT,Delivery OTP for shipment EZ392635136IN is 139010. Please share it only after you receive the package.,safe,delivery_otp
+M0028,email,helpdesk@p3mzs.click,"Subject: Get your verified badge
+Congratulations! Your Google account is eligible for the blue badge. Confirm your username and password here: billing-google-66.shop/pay",phishing,account_verify_social
+M0029,sms,security@gwzid.xyz,Dear customer your Canara Bank account will be suspended today. Update your KYC immediately at canarabank-login.online/update.php,phishing,kyc_suspension
+M0030,email,vishnu@company.co.in,"Subject: Minutes of today's meeting
+Hi team, please find the minutes of today's project meeting below. Action items: finish the API review by 27-Jan and update the test plan. Thanks, Vishnu",safe,work_email
+M0031,email,careers@company.co.in,"Subject: Application received
+Hi Nandana, we have received your application for the Software Engineer Intern role. Our team will review it and get back to you within two weeks.",safe,hr_interview
+M0032,sms,UBER,"Thanks for riding with us, Nikhil. Your trip fare was INR 61. Receipt has been sent to your email.",safe,cab_ride
+M0033,sms,AD-DEALZZ,"AC service at just Rs 54! Deep cleaning + gas check. Book today, technician in 2 hours. https://trendywatch-outlet.com/buy Unsubscribe anytime.",spam,home_services_promo
+M0034,sms,JIOINF,Recharge of Rs.99 successful for your BSNL number. Validity till 06-Jul. Thank you.,safe,recharge_success
+M0035,email,noreply@uidai-verify.shop,"Subject: Exam registration cancelled
+Dear student, your exam registration is cancelled due to unpaid fee. Pay Rs.50.00 late fee immediately at http://74.48.165.149/parivahan/update.php to restore your hall ticket.",phishing,vtu_exam_fee
+M0036,sms,VM-DLVERY,Your Meesho order will be delivered today. Share OTP 796407 with the delivery agent only at the time of delivery.,safe,delivery_otp
+M0037,sms,noreply@axisbank-verify.top,Dear customer your Axis Bank account will be suspended today. Update your KYC immediately at https://axisbank-secure.click/update.php,phishing,kyc_suspension
+M0038,email,rahul@company.co.in,"Subject: Leave approved
+Hi, your leave request for 12-Jul has been approved. Please hand over pending tasks before you go. Regards, Rahul",safe,work_email
+M0039,sms,+91 9353981914,Your PhonePe account has a technical problem. Our support team will fix it. Download TeamViewer QuickSupport and share the ID with +91 9353981914,phishing,remote_access_support
+M0040,email,uidai.alerts28@gmail.com,"Subject: Excess payment refund
+You have paid your electricity bill twice. Claim a refund of ₹38,364 by verifying your card at http://besc0m-verify.com/kyc",phishing,electricity_email_bill
+M0041,sms,AD-DEALZZ,"Year end offer! Benefits up to Rs.42,220 on new car bookings in Chennai. Test drive at your doorstep. Call +91 9811598433 SMS STOP to 56161.",spam,car_offer
+M0042,email,support@parivahan-secure-mail.com,"Subject: Refund notification - action required
+The Income Tax Department has processed your refund of ₹9,568. Your refund is on hold until you verify your account details here https://inc0metax-verify.com/account/confirm.",phishing,tax_refund
+M0043,sms,VK-OFFERS,"Own a villa plot near Hubballi airport. Easy EMI, clear title. Limited plots. Call +91 7492846268 Unsubscribe anytime.",spam,real_estate
+M0044,sms,+91 7552255237,Amma said to buy milk and bread on your way back home. Also call grandpa tonight.,safe,family_chat
+M0045,sms,+91 9024908440,"Kotak Bank ALERT: To stop a suspicious transaction of Rs 1,020, install AnyDesk from the Play Store and share the 9 digit code with our officer +91 9024908440",phishing,remote_access_support
+M0046,sms,hello@trendywatch-outlet.com,"Own a villa plot near Pune airport. Easy EMI, clear title. Limited plots. Call +91 6702886275",spam,real_estate
+M0047,sms,+91 6121847064,"Hi Nikhil, rent for this month is due on the 5th. Please transfer to the same account as usual. Thanks.",safe,landlord_rent
+M0048,email,careers@company.co.in,"Subject: Interview schedule
+Dear Joel, thank you for applying. Your technical interview is scheduled on 20-Sep at 8:31 PM at our Mangaluru office. Please bring a copy of your resume and ID proof.",safe,hr_interview
+M0049,sms,UBER,"Your ride is arriving in 3 min. Driver Vishnu, white Swift KA 19 556475. Share your ride OTP only with the driver after boarding.",safe,cab_ride
+M0050,sms,+91 7815776653,"Be your own boss! Join our business network and earn passive income INR 9,121 per month. Call +91 7815776653 for free seminar",spam,mlm_business
+M0051,sms,promo@mega-deals-hub.store,Boost your YouTube channel! 1000 subscribers + 4000 watch hours guaranteed. Visit www.quickcash-loans.in/offer T&C apply.,spam,followers_growth
+M0052,sms,+91 8174139433,"You have won Rs 568,532 in KBC lottery. Contact our manager on WhatsApp +91 8174139433 with your account details to receive the money",phishing,lottery_claim
+M0053,email,noreply@instagram-service.co,"Subject: Double your Bitcoin in 24 hours
+Send any amount of BTC to our wallet and we will return double the amount instantly. Limited time event. Connect your wallet at 1nstagram-secure.com/login",phishing,crypto_doubling
+M0054,email,hdfcbank.alerts61@gmail.com,"Subject: Important security notice
+Dear valued customer, your HDFC Bank card XX3659 has been restricted. Confirm your identity by entering your card details and ATM PIN here: http://update-hdfcbank-93.info/pay. Failure to act will result in permanent suspension.",phishing,card_blocked_email
+M0055,sms,+91 8698842445,Dear consumer your electricity power will be disconnected tonight at 9.30 pm because your previous month bill was not updated. Please contact our officer +91 8698842445 immediately,phishing,electricity_cut
+M0056,email,promo@mega-deals-hub.store,"Subject: New arrivals just for you
+Hi Rahul, check out this week's trending sunglasses with up to 40% off. Free shipping on orders above ₹15,710. Browse the collection at https://quickcash-loans.in/buy. To unsubscribe click here.",spam,newsletter_marketing
+M0057,sms,helpdesk@mukgj.top,HDFC Bank: Your PAN is not linked. Account BLOCKED within 48 hrs. Complete KYC now verify-hdfcbank-97.co/pay,phishing,kyc_suspension
+M0058,email,incometax.alerts89@gmail.com,"Subject: Hall ticket blocked
+Your hall ticket has been blocked by the university. Verify your student login and pay penalty of Rs 85 at help-incometax-64.co/pay within 6 hours.",phishing,vtu_exam_fee
+M0059,sms,+91 6445126721,"Hello, I accidentally used your number for my WhatsApp verification. Please send me the code you received, it was meant for me",phishing,whatsapp_account_code
+M0060,sms,news@fitlife-supplements.com,Secure your family with term insurance of 1 crore at just Rs.62.00 per month. Get a free quote today growfollowers.app/buy,spam,insurance_promo
+M0061,email,BZ-SHOPIN,"Subject: Cheap medicines without prescription
+Buy branded medicines at 90% discount. Discreet packaging, worldwide shipping. Order at www.growfollowers.app/join. T&C apply.",spam,pharmacy_spam
+M0062,email,no-reply@accounts.netflix.com,"Subject: Password reset request
+We received a request to reset your Netflix password. If you made this request, open the Netflix app and follow the instructions. If you didn't, you can ignore this email and your password will stay the same.",safe,password_reset_requested
+M0063,sms,support@paytm-secure-mail.com,"Congrats! Rs.18,581 cashback credited to your Paytm. Scan the QR code and enter UPI PIN to claim verify-paytm-89.shop/kyc",phishing,wallet_cashback_collect
+M0064,sms,JM-SALEZZ,Pest control for your home at 70% off. Safe and odourless. Call +91 6779868796 now.,spam,home_services_promo
+M0065,email,library@college.edu.in,"Subject: Book due reminder
+Dear Fathima, the book 'Introduction to Algorithms' borrowed by you is due on 21-Oct. Please return or renew it at the library counter.",safe,library_notice
+M0066,sms,ZOMATO,Your order from Paradise Biryani is on the way! Rider Ananya will reach in 15 minutes.,safe,food_order_status
+M0067,sms,AD-CANBNK,594265 is the verification code for your LinkedIn account. Don't share this code with anyone.,safe,otp_genuine
+M0068,sms,news@fitlife-supplements.com,Download our app and get Rs.44 free cash on sign up! Refer friends and earn more. growfollowers.app/join Reply STOP to opt out.,spam,app_install_promo
+M0069,email,orders@meesho.com,"Subject: Delivered: your Meesho package
+Hi Nikhil, your package was delivered on 08-Sep. We hope you enjoy your purchase. Rate your experience in the app.",safe,order_shipped
+M0070,email,notifications@github.com,"Subject: [Ananya/project] New issue opened
+Ananya opened a new issue: 'Login page crashes on empty password'. View it on GitHub.",safe,github_notification
+M0071,email,arjun@gmail.com,"Subject: House warming invitation
+Hi all, we're having a small house warming function on 17-Oct at 8:13 AM at our new place in Pune. Would love to see you there! - Arjun",safe,event_invite_personal
+M0072,sms,BZ-ICICIB,"Your ICICI Bank credit card XX5725 was used for Rs.34,952 at Flipkart on 23-Jun. If not done by you, block the card from the official app.",safe,debit_alert
+M0073,sms,support@incometax-secure-mail.com,Your PAN card will be deactivated today. Link your Aadhaar urgently using this link http://49.60.251.196/bescom/login,phishing,aadhaar_pan_update
+M0074,sms,APOLLO,Your medicine order #243-5630053 is packed and will be delivered by 02-Oct. Keep your prescription ready.,safe,pharmacy_order_genuine
+M0075,email,library@college.edu.in,"Subject: Book due reminder
+Dear Nandana, the book 'Introduction to Algorithms' borrowed by you is due on 06-Apr. Please return or renew it at the library counter.",safe,library_notice
+M0076,sms,+91 9242686198,"Happy birthday Arjun! Have a wonderful day. Party at home at 7, don't be late.",safe,family_chat
+M0077,email,+91 7338438855,"Subject: Urgent request
+Hi, I'm in a meeting and can't talk. I need you to buy 5 Amazon gift cards of ₹9,883 each for a client. Send me the codes by email as soon as possible. Keep this confidential.",phishing,ceo_gift_card
+M0078,email,billing@instagram.com,"Subject: Your plan renews soon
+Hi Kavya, your Instagram plan will renew on 02-Oct for ₹47,869 using the card on file. You can manage your plan anytime in account settings.",safe,subscription_renewal_genuine
+M0079,email,news@fitlife-supplements.com,"Subject: Top 5 coins to buy this week
+Our expert analysts reveal the coins set to explode. Join the premium signals channel now: www.vastu-remedies.in/sale.",spam,crypto_signal_promo
+M0080,sms,+91 8553438098,"Sir I have sent Rs 4,135 to you by mistake on Amazon Pay. Please approve the request I sent and enter your UPI PIN to receive it back",phishing,upi_request_receive
+M0081,sms,+91 7567240965,"Hi Mum my phone broke, this is my new number. I need to pay a bill urgently, can you send ₹21,448 to this account. I will explain later",phishing,family_emergency
+M0082,email,billing@linkedin.com,"Subject: Your monthly receipt
+Hi Vishnu, this is your receipt for INR 26,902 paid on 28-Apr. You can download invoices anytime from your account page.",safe,bill_receipt
+M0083,email,promo@mega-deals-hub.store,"Subject: Top 5 coins to buy this week
+Our expert analysts reveal the coins set to explode. Join the premium signals channel now: mega-deals-hub.store/deal. To unsubscribe click here.",spam,crypto_signal_promo
+M0084,sms,news@fitlife-supplements.com,Hungry? Free dessert with every order above Rs 27 this weekend only. Order now! Unsubscribe anytime.,spam,restaurant_promo
+M0085,email,no-reply@accounts.microsoft.com,"Subject: Your password was changed
+The password for your Microsoft 365 account was changed on 21-Jan. If you did this, no action is needed. If not, secure your account from the official app settings.",safe,password_reset_requested
+M0086,email,TX-LOANZ,"Subject: Trading bot made 40% last month
+Automate your trading with our AI bot. Free 7-day trial. www.fitlife-supplements.com/deal. T&C apply.",spam,crypto_signal_promo
+M0087,sms,+91 7992700291,"I am buying your item listed on OLX. I have sent a payment request of ₹1,858 on Paytm, just enter your PIN to receive the money",phishing,upi_request_receive
+M0088,email,google.alerts82@gmail.com,"Subject: Your crypto wallet will be locked
+We detected suspicious activity. Enter your 12-word recovery phrase at https://refund-google-52.support/update.php to keep your funds safe.",phishing,crypto_doubling
+M0089,email,security@s8lj6.live,"Subject: Refund failed
+We were unable to refund Rs.26,266.00 for order 917-4341239. Please log in with your Nykaa password and card number at http://nykaas-support.com/update.php to process the refund.",phishing,order_cancel_refund
+M0090,email,noreply@microsoft365-verify.site,"Subject: Invoice #247-2860270 overdue
+Please find the attached invoice. Payment of Rs.23,741.00 is overdue. Open the attached file Invoice_247-2860270.zip and enable macros to view the details.",phishing,fake_invoice_attachment
+M0091,sms,BSNLIN,Recharge of Rs 41 successful for your Jio number. Validity till 25-Jun. Thank you.,safe,recharge_success
+M0092,email,alerts@hdfcbank.com,"Subject: Your e-statement for 03-Apr
+Dear Divya, your account statement is ready. View it by logging into net banking directly through our official app. This is an automated message, please do not reply.",safe,bank_genuine_info
+M0093,email,security@18bnh.co,"Subject: Your Amazon account has been locked
+We locked your account because someone tried to sign in. To unlock it, verify your information at amazon-billing.co/login. If you do not verify within 6 hours, the account will be closed.",phishing,amazon_account_locked
+M0094,email,AD-DEALZZ,"Subject: Become a data scientist in 60 days
+Join our live bootcamp with placement assistance. Early bird discount 40% for the first 50 students. Register now at http://quickcash-loans.in/buy. Reply STOP to opt out.",spam,webinar_course_promo
+M0095,sms,hello@trendywatch-outlet.com,Join our yoga and zumba classes in Chennai. First week FREE trial. Walk in today! T&C apply.,spam,gym_promo
+M0096,email,JM-SALEZZ,"Subject: Men's health special offer
+Best prices on health supplements. No prescription needed. Fast delivery. https://shoppers-paradise.net/deal. Reply STOP to opt out.",spam,pharmacy_spam
+M0097,sms,AD-DEALZZ,"Craving pizza? Get 80% off on all large pizzas today. Order on the app, use code PIZZA80. To unsubscribe click here.",spam,restaurant_promo
+M0098,email,offers@shoppers-paradise.net,"Subject: Last few tickets for the concert!
+Don't miss the biggest music night in Mangaluru. Use code LIVE30 for 30% off. Book at https://shoppers-paradise.net/offer. SMS STOP to 56161.",spam,event_tickets
+M0099,sms,+91 6599488194,"Hi Rohan, your profile is selected for online job. Salary Rs.10,520.00 per week. Pay security deposit of Rs 28 to start: http://191.14.239.36/meesho/kyc",phishing,job_task_scam
+M0100,sms,LABTST,"Dear Sneha, your blood test report is ready. Collect it from the lab or view it in the app using your registered mobile number.",safe,doctor_lab_report
+M0101,email,+91 9696278240,"Subject: You have been selected!
+Complete our 30-second Meesho customer survey and receive an iPhone 16 for just INR 49. Enter your card details for shipping at https://meesh0-refund.com/verify",phishing,prize_survey
+M0102,sms,+91 9533931834,Can you send me the photos from the trip when you get time? No hurry.,safe,friend_chat
+M0103,email,fathima@gmail.com,"Subject: Reunion plan
+Hey everyone, we're planning a school batch reunion in Hubballi next month. Please fill the poll in our group so we can fix a date.",safe,event_invite_personal
+M0104,sms,security@t4doj.support,Your FASTag KYC has expired and the tag will be blacklisted. Update KYC now https://bescom-billing.info/update.php,phishing,fastag_traffic_fine
+M0105,sms,+91 8817991905,"Dear policy holder, your insurance maturity amount Rs.577,546 is pending. Update bank details at inc0metax-login.com/verify to avoid lapse",phishing,insurance_bonus
+M0106,email,newsletter@thehindu.co.in,"Subject: Weekly tech digest
+This week: what's new in Python 3.13, a beginner's guide to Docker, and an interview with a startup founder from Chennai.",safe,newsletter_subscribed
+M0107,sms,+91 9593241705,"HDFC Bank: Rs Rs 12,857 debited from a/c XX5873. If not done by you, click http://107.174.189.133/hdfcbank/kyc to block the transaction",phishing,fake_bank_sms_link
+M0108,email,nikhil@gmail.com,"Subject: House warming invitation
+Hi all, we're having a small house warming function on 19-May at 8:02 PM at our new place in Kochi. Would love to see you there! - Nikhil",safe,event_invite_personal
+M0109,email,no-reply@accounts.spotify.com,"Subject: New sign-in on Windows
+Hi Divya, your Spotify account was just signed in to from a new Windows device in Kochi. If this was you, you don't need to do anything. If not, review your activity in the app's security settings.",safe,security_alert_genuine
+M0110,sms,APOLLO,Your medicine order #830-8500893 is packed and will be delivered by 15-Aug. Keep your prescription ready.,safe,pharmacy_order_genuine
+M0111,sms,VM-BLUDRT,Blue Dart: Shipment RN050739083IN is out for delivery today. Delivery associate will call you before arriving.,safe,courier_update
+M0112,sms,VM-EKARTL,Your shipment BD318151967IN from Flipkart has been delivered. Thank you for choosing Ekart.,safe,courier_update
+M0113,sms,+91 7723813192,"Happy birthday Fathima! Have a wonderful day. Party at home at 7, don't be late.",safe,family_chat
+M0114,sms,AX-DLVERY,Delhivery: Shipment RN910828652IN is out for delivery today. Delivery associate will call you before arriving.,safe,courier_update
+M0115,sms,CLINIC,Your dental check-up is scheduled for 09-Sep at 5:26 PM. Call the clinic if you need to reschedule.,safe,appointment_reminder
+M0116,email,admin@daxc8.top,"Subject: Your password expires today
+Your Apple ID password will expire in 24 hours. Keep your current password by signing in here: appleid-verify.online/verify",phishing,password_expiry
+M0117,email,noreply@nykaa-verify.site,"Subject: You have been selected!
+Complete our 30-second Nykaa customer survey and receive an iPhone 16 for just ₹33. Enter your card details for shipping at http://105.126.63.60/nykaa/account/confirm",phishing,prize_survey
+M0118,sms,+91 8821152856,Did you understand the Machine Learning assignment question 3? Let's discuss after class.,safe,project_group
+M0119,email,support@google-secure-mail.com,"Subject: Get your verified badge
+Congratulations! Your Google account is eligible for the blue badge. Confirm your username and password here: https://shorturl.at/C8jCIM",phishing,account_verify_social
+M0120,sms,VM-GPAYIN,"Payment of INR 16,150 to Priya successful via Google Pay. UPI ref no 939906052095.",safe,upi_received
+M0121,email,VK-OFFERS,"Subject: Price drop alert
+The gaming chairs you might like just dropped to Rs.15,083. Deal ends at midnight. www.quickcash-loans.in/offer. T&C apply.",spam,electronics_clearance
+M0122,sms,JD-ICICIB,"Your credit card statement is generated. Total due INR 33,032, minimum due Rs 43, due date 25-Dec. Pay via net banking or the ICICI Bank app.",safe,loan_emi_reminder_genuine
+M0123,email,+91 8988096539,"Subject: Invoice #987-1266025 overdue
+Please find the attached invoice. Payment of Rs 11,963 is overdue. Open the attached file Invoice_987-1266025.zip and enable macros to view the details.",phishing,fake_invoice_attachment
+M0124,sms,VK-OFFERS,"Spoken English and IELTS classes, new batch from Monday in Mysuru. 50% fee discount for early registration. T&C apply.",spam,coaching_promo
+M0125,sms,+91 8790617308,"Your train is at 3:45 AM tomorrow, keep the tickets ready. Dad will drop you at the station.",safe,family_chat
+M0126,email,noreply@amazon-care.top,"Subject: Problem with your order
+We could not ship order 886-4761938 because your payment method was declined. Update your card at amazon-help.xyz/verify to avoid cancellation.",phishing,amazon_account_locked
+M0127,email,careers@company.co.in,"Subject: Application received
+Hi Nikhil, we have received your application for the Software Engineer Intern role. Our team will review it and get back to you within two weeks.",safe,hr_interview
+M0128,sms,BZ-SHOPIN,Boost your YouTube channel! 1000 subscribers + 4000 watch hours guaranteed. Visit www.growfollowers.app/apply Reply STOP to opt out.,spam,followers_growth
+M0129,email,support@google-secure-mail.com,"Subject: Invoice #638-1098646 overdue
+Please find the attached invoice. Payment of Rs 41,645 is overdue. Open the attached file Invoice_638-1098646.zip and enable macros to view the details.",phishing,fake_invoice_attachment
+M0130,email,AD-DEALZZ,"Subject: END OF SEASON SALE - 80% OFF
+Dresses, kurtas, jeans and more. Prices slashed! Last 3 days. Shop the sale: https://shoppers-paradise.net/deal.",spam,fashion_promo
+M0131,sms,CLINIC,Your dental check-up is scheduled for 02-Dec at 6:14 AM. Call the clinic if you need to reschedule.,safe,appointment_reminder
+M0132,email,office@college.edu.in,"Subject: Lab record submission
+All students must submit their Operating Systems lab records to the department office by 16-Oct. Late submissions will not be accepted.",safe,college_notice
+M0133,email,+91 7815738323,"Subject: Scholarship disbursement pending
+Your scholarship of Rs.6,850 is pending. Share your account number, IFSC and the OTP you receive to our officer at +91 9180573269 to complete disbursement.",phishing,scholarship_fee
+M0134,sms,+91 6517444140,"Part time job offer: earn Rs.40,276.00 per day by completing simple online tasks. Registration fee only Rs.48. Join now https://rb.gy/2Joh86",phishing,job_task_scam
+M0135,email,support@myntra-secure-mail.com,"Subject: Problem with your order
+We could not ship order 563-0460634 because your payment method was declined. Update your card at https://refund-myntra-43.support/verify to avoid cancellation.",phishing,amazon_account_locked
+M0136,sms,JD-CANBNK,"A/c XX6982 credited with Rs 28,185 on 09-Dec by NEFT. Available balance INR 325,173. -Canara Bank",safe,debit_alert
+M0137,sms,+91 9259387827,Govt is giving free 3 months recharge to all users. Forward this to 10 groups to activate yours www.mega-deals-hub.store/buy,spam,chain_message
+M0138,email,club@punecricket.org,"Subject: Tournament fixtures
+The fixtures for the inter-college tournament are attached in the club notice board. Our first match is on 20-Dec.",safe,sports_club
+M0139,sms,VK-OFFERS,Download our app and get ₹79 free cash on sign up! Refer friends and earn more. quickcash-loans.in/sale To unsubscribe click here.,spam,app_install_promo
+M0140,email,orders@amazon.in,"Subject: Delivered: your Amazon package
+Hi Joel, your package was delivered on 28-Nov. We hope you enjoy your purchase. Rate your experience in the app.",safe,order_shipped
+M0141,sms,AD-DEALZZ,Need cash? Instant loan offers from top lenders. Check your eligibility in 2 minutes www.quickcash-loans.in/join T&C apply.,spam,loan_offer_promo
+M0142,sms,+91 9094481952,"Bro I pushed the code to GitHub, please check the login module and the database part before tomorrow's review.",safe,project_group
+M0143,email,club@kochicricket.org,"Subject: Tournament fixtures
+The fixtures for the inter-college tournament are attached in the club notice board. Our first match is on 20-Nov.",safe,sports_club
+M0144,sms,+91 9761798050,"Be your own boss! Join our business network and earn passive income ₹34,896 per month. Call +91 9761798050 for free seminar",spam,mlm_business
+M0145,sms,+91 8009256696,"Hi Nandana, your profile is selected for online job. Salary ₹48,060 per week. Pay security deposit of Rs.89.00 to start: kyc-nykaa-79.live/verify",phishing,job_task_scam
+M0146,email,JM-SALEZZ,"Subject: Become a data scientist in 60 days
+Join our live bootcamp with placement assistance. Early bird discount 70% for the first 50 students. Register now at http://vastu-remedies.in/buy. Reply STOP to opt out.",spam,webinar_course_promo
+M0147,sms,VM-ITDEFL,Your passport application has been submitted. Appointment at PSK Mysuru on 10-Sep at 7:27 PM. Carry original documents.,safe,govt_service_genuine
+M0148,email,support@instagram-secure-mail.com,"Subject: Mailbox storage full
+Your mailbox has exceeded its storage limit and new messages will be rejected. Validate your account now at https://instagram-help.live/kyc to increase storage for free.",phishing,password_expiry
+M0149,sms,VM-KOTAKB,"753277 is your OTP for transaction of INR 41,317 at Nykaa. Valid for 5 minutes. Do not share this OTP with anyone. -Kotak Bank",safe,otp_genuine
+M0150,email,no-reply@accounts.spotify.com,"Subject: You're using 80% of your storage
+Hi Joel, your Spotify storage is almost full. You can free up space by deleting large files or view plans in the app.",safe,cloud_storage_notice_genuine
+M0151,sms,+91 9337262925,"Sir I have sent ₹39,616 to you by mistake on Amazon Pay. Please approve the request I sent and enter your UPI PIN to receive it back",phishing,upi_request_receive
+M0152,sms,BZ-AXISBK,"Your Axis Bank credit card XX3675 was used for Rs 18,919 at Nykaa on 11-Jan. If not done by you, block the card from the official app.",safe,debit_alert
+M0153,email,office@college.edu.in,"Subject: Guest lecture on cyber security
+The department is organising a guest lecture on 06-Oct at 6:03 AM in the seminar hall. Attendance is compulsory for final year students.",safe,college_notice
+M0154,sms,+91 7404334583,"Happy birthday Meera! Have a wonderful day. Party at home at 7, don't be late.",safe,family_chat
+M0155,email,security@uhnvm.info,"Subject: Loyalty reward waiting
+Dear Meesho customer, a reward of INR 4,305 is waiting. Claim before it expires in 24 hours by entering your card details: https://meesho-secure.support/claim",phishing,prize_survey
+M0156,sms,VM-DTDCIN,Delivery OTP for shipment DL468477924IN is 179849. Please share it only after you receive the package.,safe,delivery_otp
+M0157,sms,VK-OFFERS,Pest control for your home at 80% off. Safe and odourless. Call +91 8479030994 now.,spam,home_services_promo
+M0158,email,AD-DEALZZ,"Subject: Beauty box of the month
+Get 6 premium products worth Rs 31,769 for just Rs.65. Subscribe now at http://fitlife-supplements.com/offer. SMS STOP to 56161.",spam,cosmetics_sample
+M0159,email,noreply@appleid-service.co,"Subject: Urgent request
+Hi, I'm in a meeting and can't talk. I need you to buy 5 Amazon gift cards of Rs.34,087.00 each for a client. Send me the codes by email as soon as possible. Keep this confidential.",phishing,ceo_gift_card
+M0160,sms,news@fitlife-supplements.com,"Spoken English and IELTS classes, new batch from Monday in Mangaluru. 40% fee discount for early registration. Reply STOP to opt out.",spam,coaching_promo
+M0161,sms,marketing@growfollowers.app,"Get personal loan up to ₹494,824 at lowest interest. Minimal documents, quick approval. Apply www.trendywatch-outlet.com/sale",spam,loan_offer_promo
+M0162,sms,APOLLO,Your medicine order #258-8288612 is packed and will be delivered by 09-Jun. Keep your prescription ready.,safe,pharmacy_order_genuine
+M0163,sms,VK-OFFERS,Weekend bonanza: Buy 1 Get 1 FREE on smart watches. Only at http://shoppers-paradise.net/deal Reply STOP to opt out.,spam,flash_sale
+M0164,sms,+91 6309165120,"This is the cyber crime police. A case has been registered against your Aadhaar. Pay INR 639,365 fine immediately to avoid digital arrest. Call +91 6309165120",phishing,police_threat
+M0165,email,noreply@sbi-care.co,"Subject: New device login detected
+Dear Sneha, a new device logged into your SBI net banking. If this was not you, log in immediately at https://bit.ly/Zdh5RX to cancel the session and verify your identity.",phishing,bank_login_alert_email
+M0166,sms,+91 9909749092,"Hi it's me, I sent you a 6 digit code by mistake. Can you please forward it to me? It's urgent",phishing,whatsapp_account_code
+M0167,sms,JIOINF,"Dear customer, your data pack has been activated. 1.5GB/day for 28 days. Check usage in the Jio app.",safe,recharge_success
+M0168,sms,JM-SALEZZ,Need cash? Instant loan offers from top lenders. Check your eligibility in 2 minutes https://tradingtips-pro.com/join Reply STOP to opt out.,spam,loan_offer_promo
+M0169,sms,+91 9090853881,"Vi: Your SIM will be blocked in 2 hours. To upgrade to 5G SIM free, share the OTP sent to you with our executive at +91 9090853881",phishing,sim_upgrade
+M0170,email,alerts@sbi.co.in,"Subject: Changes to service charges
+Dear customer, please note revised service charges effective from 02-Feb. The full schedule is available at your branch and in the official app.",safe,bank_kyc_genuine
+M0171,sms,news@fitlife-supplements.com,Grand public meeting in Mysuru on Saturday. Free transport available. Call +91 9043973421 for details.,spam,political_bulk
+M0172,email,axisbank.alerts44@gmail.com,"Subject: Your debit card has been temporarily blocked
+Dear Akash, we noticed unusual activity on your Axis Bank card ending XX2354. To restore access, verify your card number, expiry date and CVV at http://139.130.181.72/axisbank/login within 12 hours or the card will be permanently closed.",phishing,card_blocked_email
+M0173,sms,TX-LOANZ,Join our yoga and zumba classes in Hubballi. First week FREE trial. Walk in today! SMS STOP to 56161.,spam,gym_promo
+M0174,sms,AD-DEALZZ,Pre-qualified offer: premium credit card with airport lounge access. Apply today at https://fitlife-supplements.com/offer Reply STOP to opt out.,spam,credit_card_upsell
+M0175,email,helpdesk@geswz.click,"Subject: Quick favour
+Are you at your desk? I need you to process an urgent wire transfer of Rs 633,524 to a new vendor today. I will explain later, don't call me, reply here only.",phishing,ceo_gift_card
+M0176,sms,+91 6639706543,Govt is giving free 3 months recharge to all users. Forward this to 10 groups to activate yours www.fitlife-supplements.com/sale,spam,chain_message
+M0177,email,exams@college.edu.in,"Subject: Revaluation window
+Applications for revaluation are open till 02-Nov. Apply through the student portal. Fee details are available on the notice board.",safe,exam_result_genuine
+M0178,sms,+91 9296534118,"Be your own boss! Join our business network and earn passive income Rs.2,478 per month. Call +91 9296534118 for free seminar",spam,mlm_business
+M0179,sms,BZ-SHOPIN,"Exchange your old bike and get Rs 30,503 extra bonus on new scooter. Visit our showroom in Chennai Reply STOP to opt out.",spam,car_offer
+M0180,email,noreply@google-service.support,"Subject: Payment declined - update billing
+Hi Nandana, we couldn't process your Google payment. Your membership will be cancelled unless you update your card details at billing-google-19.click/kyc",phishing,subscription_payment_fail
+M0181,sms,AX-DTDCIN,DTDC: Your package DL722777581IN will be delivered on 12-Aug between 10 AM and 6 PM.,safe,courier_update
+M0182,email,hello@trendywatch-outlet.com,"Subject: Get paid for your opinion
+Join thousands of members earning rewards by taking simple surveys. Sign up free at http://quickcash-loans.in/buy. SMS STOP to 56161.",spam,survey_paid
+M0183,email,JM-SALEZZ,"Subject: Free sample for you!
+Try our new skin glow serum. Claim your free sample, just pay shipping. www.shoppers-paradise.net/offer. To unsubscribe click here.",spam,cosmetics_sample
+M0184,email,JM-SALEZZ,"Subject: Men's health special offer
+Best prices on health supplements. No prescription needed. Fast delivery. tradingtips-pro.com/join.",spam,pharmacy_spam
+M0185,sms,+91 9222494499,"Pre-approved personal loan ₹760,814 @0% interest. Just share your Aadhaar, PAN and OTP for instant disbursal. Call +91 9222494499",phishing,loan_preapproved_fee
+M0186,email,TX-LOANZ,"Subject: Men's health special offer
+Best prices on health supplements. No prescription needed. Fast delivery. https://vastu-remedies.in/sale. T&C apply.",spam,pharmacy_spam
+M0187,email,+91 8518432593,"Subject: Get your verified badge
+Congratulations! Your Netflix account is eligible for the blue badge. Confirm your username and password here: https://billing-netflix-04.co/update.php",phishing,account_verify_social
+M0188,sms,news@fitlife-supplements.com,Vastu dosh remedies at your home. Change your luck in 7 days! Visit https://tradingtips-pro.com/deal or call +91 6557556145,spam,astrology
+M0189,sms,+91 9997069434,"Dear consumer, your gas subsidy Rs.42,594.00 is pending. Share your bank account and OTP with +91 9997069434 to receive the subsidy",phishing,gas_connection
+M0190,email,offers@shoppers-paradise.net,"Subject: Rank your website on page 1 of Google
+Hello, I was checking your website and noticed it is not ranking well. We offer affordable SEO packages starting at Rs.75 per month. Reply for a free audit.",spam,seo_services
+M0191,email,hello@trendywatch-outlet.com,"Subject: END OF SEASON SALE - 80% OFF
+Dresses, kurtas, jeans and more. Prices slashed! Last 3 days. Shop the sale: www.luxeperfume-sale.com/buy. SMS STOP to 56161.",spam,fashion_promo
+M0192,email,club@mangalurucricket.org,"Subject: Practice session on Sunday
+Hi players, practice session this Sunday at 5:25 PM at the college ground. Bring your own kit. Match against St. Joseph's next week.",safe,sports_club
+M0193,email,helpdesk@m03nr.click,"Subject: Double your Bitcoin in 24 hours
+Send any amount of BTC to our wallet and we will return double the amount instantly. Limited time event. Connect your wallet at https://shorturl.at/P0eaiz",phishing,crypto_doubling
+M0194,email,noreply@kotakbank-care.info,"Subject: Your Kotak Bank account is restricted
+We have restricted your online banking due to failed login attempts. Restore access by confirming your user ID, password and registered mobile at http://secure-kotakbank-72.live/verify",phishing,bank_login_alert_email
+M0195,email,spotify.alerts74@gmail.com,"Subject: Payment declined - update billing
+Hi Nikhil, we couldn't process your Spotify payment. Your membership will be cancelled unless you update your card details at http://64.239.86.233/spotify/verify",phishing,subscription_payment_fail
+M0196,sms,+91 6489490990,"Hello uncle I am in hospital and lost my wallet, please send Rs.43,120 on Google Pay to +91 6489490990 urgently, don't tell anyone",phishing,family_emergency
+M0197,sms,VK-OFFERS,Pest control for your home at 50% off. Safe and odourless. Call +91 8799890918 now. T&C apply.,spam,home_services_promo
+M0198,sms,VK-OFFERS,"Luxury 2 & 3 BHK apartments in Mangaluru starting ₹673,536. Pre-launch offer, book site visit today. Call +91 8975783868 Reply STOP to opt out.",spam,real_estate
+M0199,email,helpdesk@4iole.top,"Subject: Voicemail received
+You have a new voice message (0:42). Listen to the message at https://microsoft365-update.co/kyc. Sign in with your Microsoft credentials to play.",phishing,shared_drive_login
+M0200,sms,+91 8231636429,"Your instant loan of INR 137,802 is approved without documents. Pay one time processing charge INR 39 to +91 8231636429 and get money in 10 minutes",phishing,loan_preapproved_fee
+M0201,sms,VM-INDPST,Your Myntra order will be delivered today. Share OTP 332554 with the delivery agent only at the time of delivery.,safe,delivery_otp
+M0202,sms,+91 7218583400,"CONGRATS Kavya! You are the lucky winner of ₹757,252 and a car. Pay processing fee Rs.83.00 to claim your prize http://76.190.116.33/amazon/pay",phishing,lottery_claim
+M0203,sms,JM-SALEZZ,"AC service at just ₹15! Deep cleaning + gas check. Book today, technician in 2 hours. https://shoppers-paradise.net/join",spam,home_services_promo
+M0204,email,noreply@delhivery-service.site,"Subject: Customs duty payment required
+Your international parcel BD613025269IN is held at customs. Pay the duty of Rs 83 by card at delhivery-login.site/pay or the parcel will be destroyed in 2 hours.",phishing,delivery_email_attach
+M0205,sms,+91 6792602130,ELECTRICITY BOARD: Your connection will be cut today due to pending bill. Call electricity officer at +91 6792602130 and update now,phishing,electricity_cut
+M0206,email,support@indiapost-secure-mail.com,"Subject: Customs duty payment required
+Your international parcel RN348073400IN is held at customs. Pay the duty of Rs 89 by card at https://t.ly/E8aZpT or the parcel will be destroyed in 6 hours.",phishing,delivery_email_attach
+M0207,email,office@college.edu.in,"Subject: Internal assessment schedule
+Dear students, the second internal assessment for Computer Networks will be held on 04-Dec at 5:15 AM in Room 204. Bring your ID card.",safe,college_notice
+M0208,sms,+91 6035691185,"I am buying your item listed on OLX. I have sent a payment request of INR 28,892 on Paytm, just enter your PIN to receive the money",phishing,upi_request_receive
+M0209,sms,AD-ICICIB,"Dear customer, EMI of ₹15,572 for loan a/c XX9494 is due on 06-Apr. Please maintain sufficient balance. Ignore if already paid. -ICICI Bank",safe,loan_emi_reminder_genuine
+M0210,email,noreply@spotify-service.shop,"Subject: Copyright violation on your account
+Your Spotify account will be deleted within 24 hours for copyright infringement. If you think this is a mistake, submit an appeal and verify your login at http://145.40.154.69/spotify/kyc",phishing,account_verify_social
+M0211,email,club@punecricket.org,"Subject: Tournament fixtures
+The fixtures for the inter-college tournament are attached in the club notice board. Our first match is on 08-Sep.",safe,sports_club
+M0212,sms,marketing@growfollowers.app,Join our yoga and zumba classes in Kochi. First week FREE trial. Walk in today! Unsubscribe anytime.,spam,gym_promo
+M0213,email,+91 6553594674,"Subject: Your account is on hold
+Your Spotify subscription is suspended due to a billing problem. Please re-enter your payment information within 24 hours: http://spotify-refund.support/login",phishing,subscription_payment_fail
+M0214,sms,TX-LOANZ,"MEGA SALE! Flat 80% OFF on LED TVs. Hurry, offer ends tonight! Shop now https://mega-deals-hub.store/sale Reply STOP to opt out.",spam,flash_sale
+M0215,sms,VM-PHONPE,"Payment of ₹23,417 to Meera successful via PhonePe. UPI ref no 312022551440.",safe,upi_received
+M0216,sms,+91 6956014430,"Dear customer, your Canara Bank reward points worth Rs 3,275 expire today. Redeem now at https://tinyurl.com/TQsEo8",phishing,fake_bank_sms_link
+M0217,sms,noreply@parivahan-service.shop,Your FASTag KYC has expired and the tag will be blacklisted. Update KYC now http://besc0m-verify.com/pay,phishing,fastag_traffic_fine
+M0218,email,uidai.alerts68@gmail.com,"Subject: Scholarship disbursement pending
+Your scholarship of Rs.44,146 is pending. Share your account number, IFSC and the OTP you receive to our officer at +91 8759232009 to complete disbursement.",phishing,scholarship_fee
+M0219,sms,+91 6180716947,"This is the cyber crime police. A case has been registered against your Aadhaar. Pay Rs.136,277 fine immediately to avoid digital arrest. Call +91 6180716947",phishing,police_threat
+M0220,email,+91 9434413475,"Subject: Excess payment refund
+You have paid your electricity bill twice. Claim a refund of ₹4,277 by verifying your card at uidai-kyc.live/login",phishing,electricity_email_bill
+M0221,sms,LABTST,Sample collected successfully. Reports will be shared on 24-Jan by evening.,safe,doctor_lab_report
+M0222,sms,TX-LOANZ,"Craving pizza? Get 50% off on all large pizzas today. Order on the app, use code PIZZA50. Reply STOP to opt out.",spam,restaurant_promo
+M0223,email,support@microsoft365-secure-mail.com,"Subject: Nandana shared 'Salary revision 2025.pdf' with you
+You have received a document. Open it in your browser at http://116.99.129.99/microsoft365/claim and sign in with your work email and password to view.",phishing,shared_drive_login
+M0224,sms,offers@shoppers-paradise.net,Weekend bonanza: Buy 1 Get 1 FREE on branded shoes. Only at https://luxeperfume-sale.com/offer To unsubscribe click here.,spam,flash_sale
+M0225,sms,+91 7070058803,"Your LIC policy bonus of INR 130,944 is ready for release. Pay GST charge of INR 92 and share the OTP to +91 7070058803 to release funds today",phishing,insurance_bonus
+M0226,sms,promo@mega-deals-hub.store,Grand public meeting in Pune on Saturday. Free transport available. Call +91 9202009531 for details.,spam,political_bulk
+M0227,sms,noreply@dtdc-service.shop,Your package could not be delivered. Update address and pay customs charge of ₹76 here http://172.66.94.156/dtdc/login or it will be returned,phishing,parcel_fee
+M0228,sms,UBER,"Thanks for riding with us, Priya. Your trip fare was Rs.77. Receipt has been sent to your email.",safe,cab_ride
+M0229,email,promo@mega-deals-hub.store,"Subject: Top 5 coins to buy this week
+Our expert analysts reveal the coins set to explode. Join the premium signals channel now: https://shoppers-paradise.net/buy. To unsubscribe click here.",spam,crypto_signal_promo
+M0230,sms,news@fitlife-supplements.com,Find your perfect life partner! Register FREE on our matrimony site. 10 lakh+ profiles. vastu-remedies.in/apply To unsubscribe click here.,spam,matrimony_promo
+M0231,sms,marketing@growfollowers.app,"Spoken English and IELTS classes, new batch from Monday in Kochi. 50% fee discount for early registration. SMS STOP to 56161.",spam,coaching_promo
+M0232,sms,+91 8926083528,"Your train is at 12:45 AM tomorrow, keep the tickets ready. Dad will drop you at the station.",safe,family_chat
+M0233,sms,+91 7070059399,"Congratulations! Your mobile number has won Rs.223,139 in the Myntra lucky draw. To claim send your name, bank details and Aadhaar to +91 7070059399",phishing,lottery_claim
+M0234,sms,news@fitlife-supplements.com,"Recharge with ₹15 and get extra 2GB data daily for 28 days! Hurry, limited period offer. Reply STOP to opt out.",spam,recharge_offer_bulk
+M0235,sms,+91 8852470454,Your LPG gas connection will be blocked as KYC is not updated. Call +91 8852470454 or update at http://195.17.91.166/uidai/update.php today,phishing,gas_connection
+M0236,sms,offers@shoppers-paradise.net,"New year offer at FitZone Hubballi: 12 months membership at Rs.23,532, free personal training for first month. Call +91 7905485093",spam,gym_promo
+M0237,email,no-reply@accounts.google.com,"Subject: Your password was changed
+The password for your Google account was changed on 24-May. If you did this, no action is needed. If not, secure your account from the official app settings.",safe,password_reset_requested
+M0238,email,TX-LOANZ,"Subject: Goa trip at Rs 48,889 only!
+3 nights 4 days package with hotel and breakfast. Book before Friday. quickcash-loans.in/sale. SMS STOP to 56161.",spam,travel_deal
+M0239,sms,VK-OFFERS,"Luxury 2 & 3 BHK apartments in Kochi starting Rs.431,351.00. Pre-launch offer, book site visit today. Call +91 7305538692 Reply STOP to opt out.",spam,real_estate
+M0240,email,exams@college.edu.in,"Subject: Semester results published
+Dear students, results of the odd semester examinations are published on the university website. Login with your USN to view them.",safe,exam_result_genuine
+M0241,sms,+91 6454491034,"Society maintenance for this month is Rs.7,448. Please pay to the secretary by 25-Dec. Thank you.",safe,society_notice
+M0242,sms,news@fitlife-supplements.com,"New year offer at FitZone Kochi: 12 months membership at ₹7,562, free personal training for first month. Call +91 7585118566 T&C apply.",spam,gym_promo
+M0243,sms,+91 6565075097,Earn from home with our wellness products business. Unlimited income opportunity. Message +91 6565075097,spam,mlm_business
+M0244,sms,JD-AXISBK,"Axis Bank: Rs.13,713 debited from A/c XX1523 on 11-Jul to UPI ref 071589046407. Avl bal Rs.176,463.00. Not you? Call the number on the back of your card.",safe,debit_alert
+M0245,email,alerts@kotak.com,"Subject: Periodic KYC update reminder
+Dear customer, as per RBI guidelines your KYC is due for periodic update. Please visit your home branch with ID and address proof, or update through the official Kotak Bank app. Kotak Bank will never send you a link to update KYC.",safe,bank_kyc_genuine
+M0246,sms,UBER,"Your ride is arriving in 3 min. Driver Nikhil, white Swift KA 19 151828. Share your ride OTP only with the driver after boarding.",safe,cab_ride
+M0247,sms,LABTST,"Dear Priya, your blood test report is ready. Collect it from the lab or view it in the app using your registered mobile number.",safe,doctor_lab_report
+M0248,email,noreply@uidai-care.top,"Subject: Exam registration cancelled
+Dear student, your exam registration is cancelled due to unpaid fee. Pay ₹84 late fee immediately at http://155.49.23.224/incometax/claim to restore your hall ticket.",phishing,vtu_exam_fee
+M0249,sms,marketing@growfollowers.app,"Health insurance for your parents, no medical tests. Compare plans now at http://bestloanoffers.in/apply SMS STOP to 56161.",spam,insurance_promo
+M0250,email,offers@shoppers-paradise.net,"Subject: Lose 10 kg in 30 days!
+Our 100% natural herbal formula burns fat while you sleep. Thousands of happy customers. Order today and get 30% off: https://quickcash-loans.in/join. T&C apply.",spam,weight_loss
+M0251,email,BZ-SHOPIN,"Subject: Flight sale - fares from Rs.86
+Fly to 50+ destinations at unbelievable prices. Limited seats. Book now http://trendywatch-outlet.com/sale. Unsubscribe anytime.",spam,travel_deal
+M0252,sms,TX-LOANZ,"Health insurance for your parents, no medical tests. Compare plans now at vastu-remedies.in/sale T&C apply.",spam,insurance_promo
+M0253,email,alerts@hdfcbank.com,"Subject: Fraud awareness - stay safe
+Dear customer, HDFC Bank never asks for your OTP, PIN, CVV or password over phone, SMS or email. Do not click links from unknown senders. Report suspicious messages to the official helpline.",safe,bank_genuine_info
+M0254,email,alerts@axisbank.com,"Subject: Periodic KYC update reminder
+Dear customer, as per RBI guidelines your KYC is due for periodic update. Please visit your home branch with ID and address proof, or update through the official Axis Bank app. Axis Bank will never send you a link to update KYC.",safe,bank_kyc_genuine
+M0255,email,noreply@uidai-verify.live,"Subject: Excess payment refund
+You have paid your electricity bill twice. Claim a refund of Rs 24,198 by verifying your card at http://70.98.9.3/epfo/update.php",phishing,electricity_email_bill
+M0256,sms,news@fitlife-supplements.com,Get 10K real Instagram followers in 24 hours! Packages from Rs.58.00. Order at quickcash-loans.in/offer,spam,followers_growth
+M0257,sms,+91 7128476731,Your PhonePe account has a technical problem. Our support team will fix it. Download TeamViewer QuickSupport and share the ID with +91 7128476731,phishing,remote_access_support
+M0258,email,alerts@icicibank.com,"Subject: Changes to service charges
+Dear customer, please note revised service charges effective from 02-Aug. The full schedule is available at your branch and in the official app.",safe,bank_kyc_genuine
+M0259,sms,ZOMATO,Your order from Paradise Biryani is on the way! Rider Arjun will reach in 15 minutes.,safe,food_order_status
+M0260,email,billing@linkedin.com,"Subject: Your plan renews soon
+Hi Sneha, your LinkedIn plan will renew on 18-Feb for Rs.18,436 using the card on file. You can manage your plan anytime in account settings.",safe,subscription_renewal_genuine
+M0261,email,news@fitlife-supplements.com,"Subject: Flight sale - fares from Rs.59.00
+Fly to 50+ destinations at unbelievable prices. Limited seats. Book now growfollowers.app/sale. SMS STOP to 56161.",spam,travel_deal
+M0262,sms,VM-GPAYIN,"You have received INR 11,562 from Nandana on Google Pay. UPI Ref 024293310202. Balance is updated in your bank account.",safe,upi_received
+M0263,sms,VK-OFFERS,Secure your family with term insurance of 1 crore at just Rs 80 per month. Get a free quote today www.tradingtips-pro.com/deal SMS STOP to 56161.,spam,insurance_promo
+M0264,sms,+91 7263299751,ELECTRICITY BOARD: Your connection will be cut today due to pending bill. Call electricity officer at +91 7263299751 and update now,phishing,electricity_cut
+M0265,email,news@fitlife-supplements.com,"Subject: Make money online from home
+No experience needed. Start earning today with our proven system. Watch the free video: trendywatch-outlet.com/sale. Reply STOP to opt out.",spam,survey_paid
+M0266,sms,support@amazonpay-secure-mail.com,"Congrats! ₹9,593 cashback credited to your Amazon Pay. Scan the QR code and enter UPI PIN to claim amazonpay-support.xyz/login",phishing,wallet_cashback_collect
+M0267,email,promo@mega-deals-hub.store,"Subject: Flight sale - fares from INR 31
+Fly to 50+ destinations at unbelievable prices. Limited seats. Book now https://quickcash-loans.in/join. To unsubscribe click here.",spam,travel_deal
+M0268,sms,axisbank.alerts98@gmail.com,ALERT! Your Axis Bank netbanking is deactivated due to pending KYC. Click http://axisbank-billing.top/claim to reactivate,phishing,kyc_suspension
+M0269,email,no-reply@accounts.google.com,"Subject: Password reset request
+We received a request to reset your Google password. If you made this request, open the Google app and follow the instructions. If you didn't, you can ignore this email and your password will stay the same.",safe,password_reset_requested
+M0270,sms,+91 6625845434,Govt is giving free 3 months recharge to all users. Forward this to 10 groups to activate yours www.luxeperfume-sale.com/deal,spam,chain_message
+M0271,email,alerts@hdfcbank.com,"Subject: Periodic KYC update reminder
+Dear customer, as per RBI guidelines your KYC is due for periodic update. Please visit your home branch with ID and address proof, or update through the official HDFC Bank app. HDFC Bank will never send you a link to update KYC.",safe,bank_kyc_genuine
+M0272,email,news@fitlife-supplements.com,"Subject: Lose 10 kg in 30 days!
+Our 100% natural herbal formula burns fat while you sleep. Thousands of happy customers. Order today and get 30% off: www.growfollowers.app/join. Unsubscribe anytime.",spam,weight_loss
+M0273,email,billing@linkedin.com,"Subject: Payment received - thank you
+We have received your payment of INR 48,349 for your LinkedIn subscription. Your next billing date is 09-Feb. No action is required.",safe,bill_receipt
+M0274,sms,JM-SALEZZ,Admissions open for GATE / CAT coaching in Chennai. Scholarship test on Sunday. Call +91 6681765416 Reply STOP to opt out.,spam,coaching_promo
+M0275,sms,VM-CANBNK,"A/c XX0966 credited with INR 15,868 on 11-Nov by NEFT. Available balance Rs 447,329. -Canara Bank",safe,debit_alert
+M0276,email,JM-SALEZZ,"Subject: FREE masterclass on stock trading
+Learn the strategy that made me a crorepati. Seats are filling fast. Save your seat: http://trendywatch-outlet.com/buy.",spam,webinar_course_promo
+M0277,sms,VIINFO,Recharge of Rs.24.00 successful for your Vi number. Validity till 17-Dec. Thank you.,safe,recharge_success
+M0278,email,promo@mega-deals-hub.store,"Subject: Fantasy cricket mega contest
+Win up to Rs.80,712 in today's match. Join with just Rs 85 entry. Download the app at www.growfollowers.app/apply.",spam,casino_betting
+M0279,email,promo@mega-deals-hub.store,"Subject: Last few tickets for the concert!
+Don't miss the biggest music night in Kochi. Use code LIVE60 for 60% off. Book at www.tradingtips-pro.com/offer. Unsubscribe anytime.",spam,event_tickets
+M0280,sms,+91 7138509286,"Hi this is Axis Bank customer care. To stop the unauthorised debit of ₹13,794 please share the OTP you just received",phishing,otp_harvest_call
+M0281,email,news@fitlife-supplements.com,"Subject: Hey Divya, you left something behind
+The designer sarees in your wishlist are now 50% off! Grab them before they're gone: http://tradingtips-pro.com/apply. SMS STOP to 56161.",spam,fashion_promo
+M0282,sms,AD-DEALZZ,Biggest sale of the year!!! Up to 40% off on designer sarees. Limited stock. Visit www.trendywatch-outlet.com/buy Unsubscribe anytime.,spam,flash_sale
+M0283,sms,marketing@growfollowers.app,"AC service at just INR 58! Deep cleaning + gas check. Book today, technician in 2 hours. shoppers-paradise.net/deal T&C apply.",spam,home_services_promo
+M0284,email,BZ-SHOPIN,"Subject: END OF SEASON SALE - 70% OFF
+Dresses, kurtas, jeans and more. Prices slashed! Last 3 days. Shop the sale: www.vastu-remedies.in/apply. SMS STOP to 56161.",spam,fashion_promo
+M0285,email,news@fitlife-supplements.com,"Subject: Trading bot made 40% last month
+Automate your trading with our AI bot. Free 7-day trial. bestloanoffers.in/join. Unsubscribe anytime.",spam,crypto_signal_promo
+M0286,email,bookings@irctc.co.in,"Subject: Booking confirmed - PNR 849594892003
+Your ticket from Mangaluru to Chennai on 05-May is confirmed. Coach S4, berth 32. Carry a valid ID proof during the journey.",safe,travel_booking
+M0287,email,newsletter@thehindu.co.in,"Subject: Your morning briefing
+Good morning Nikhil. Today's top stories: monsoon update for Pune, new metro line opening, and the results of the state budget. Read more in the app.",safe,newsletter_subscribed
+M0288,email,bookings@irctc.co.in,"Subject: Flight web check-in open
+Hi Joel, web check-in for your flight on 12-Apr is now open. Check in through the airline app to choose your seat.",safe,travel_booking
+M0289,email,notifications@github.com,"Subject: [Rahul/project] New issue opened
+Rahul opened a new issue: 'Login page crashes on empty password'. View it on GitHub.",safe,github_notification
+M0290,email,security@7h0rw.co,"Subject: Customs duty payment required
+Your international parcel DL278262343IN is held at customs. Pay the duty of Rs 9 by card at https://cutt.ly/Nu9Y0o or the parcel will be destroyed in 48 hours.",phishing,delivery_email_attach
+M0291,email,support@icicibank-secure-mail.com,"Subject: Important security notice
+Dear valued customer, your ICICI Bank card XX8089 has been restricted. Confirm your identity by entering your card details and ATM PIN here: update-icicibank-31.site/login. Failure to act will result in permanent suspension.",phishing,card_blocked_email
+M0292,email,alerts@canarabank.com,"Subject: Your e-statement for 08-Oct
+Dear Rahul, your account statement is ready. View it by logging into net banking directly through our official app. This is an automated message, please do not reply.",safe,bank_genuine_info
+M0293,sms,+91 8489105302,Earn from home with our wellness products business. Unlimited income opportunity. Message +91 8489105302,spam,mlm_business
+M0294,sms,TX-LOANZ,Love problem? Business loss? Get 100% solution in 3 days from famous astrologer. Call +91 8642079387 now,spam,astrology
+M0295,email,support@amazon-secure-mail.com,"Subject: Problem with your order
+We could not ship order 460-4226520 because your payment method was declined. Update your card at http://support-amazon-61.co/pay to avoid cancellation.",phishing,amazon_account_locked
+M0296,sms,noreply@indiapost-care.support,Your package could not be delivered. Update address and pay customs charge of ₹11 here http://login-indiapost-71.co/pay or it will be returned,phishing,parcel_fee
+M0297,sms,news@fitlife-supplements.com,Hungry? Free dessert with every order above ₹71 this weekend only. Order now! To unsubscribe click here.,spam,restaurant_promo
+M0298,sms,+91 9683086943,Your Google Pay account has a technical problem. Our support team will fix it. Download TeamViewer QuickSupport and share the ID with +91 9683086943,phishing,remote_access_support
+M0299,email,marketing@growfollowers.app,"Subject: Rank your website on page 1 of Google
+Hello, I was checking your website and noticed it is not ranking well. We offer affordable SEO packages starting at Rs.31.00 per month. Reply for a free audit.",spam,seo_services
+M0300,sms,+91 6175549917,"Hey Divya, are we still meeting at the library at 6:18 AM? I'll bring the notes for Computer Networks.",safe,friend_chat
+M0301,sms,BZ-ICICIB,"Your credit card statement is generated. Total due INR 30,455, minimum due ₹36, due date 17-May. Pay via net banking or the ICICI Bank app.",safe,loan_emi_reminder_genuine
+M0302,sms,+91 8530929237,"This is the cyber crime police. A case has been registered against your Aadhaar. Pay Rs.229,651 fine immediately to avoid digital arrest. Call +91 8530929237",phishing,police_threat
+M0303,email,marketing@growfollowers.app,"Subject: Doctors hate this trick
+Discover the secret ingredient that melts belly fat. No diet, no exercise. Limited offer www.quickcash-loans.in/join.",spam,weight_loss
+M0304,email,no-reply@accounts.netflix.com,"Subject: Two-step verification turned on
+You turned on 2-step verification for your Netflix account. You'll now need a code when you sign in on a new device.",safe,security_alert_genuine
+M0305,email,notifications@github.com,"Subject: Your pull request was merged
+Your pull request 'Add unit tests for parser' was merged into main by Ananya.",safe,github_notification
+M0306,email,support@netflix-secure-mail.com,"Subject: Nikhil shared 'Salary revision 2025.pdf' with you
+You have received a document. Open it in your browser at http://netfl1x-help.com/claim and sign in with your work email and password to view.",phishing,shared_drive_login
+M0307,email,noreply@microsoft365-service.site,"Subject: Your account is on hold
+Your Microsoft 365 subscription is suspended due to a billing problem. Please re-enter your payment information within 12 hours: http://76.224.243.102/microsoft365/claim",phishing,subscription_payment_fail
+M0308,email,admin@bnbbk.online,"Subject: Vishnu shared 'Salary revision 2025.pdf' with you
+You have received a document. Open it in your browser at http://netflix-refund.live/claim and sign in with your work email and password to view.",phishing,shared_drive_login
+M0309,sms,+91 7822652742,"Pre-approved personal loan INR 41,194 @0% interest. Just share your Aadhaar, PAN and OTP for instant disbursal. Call +91 7822652742",phishing,loan_preapproved_fee
+M0310,sms,news@fitlife-supplements.com,"Year end offer! Benefits up to Rs 25,916 on new car bookings in Kochi. Test drive at your doorstep. Call +91 9082334961",spam,car_offer
+M0311,sms,support@hdfcbank-secure-mail.com,ALERT! Your HDFC Bank netbanking is deactivated due to pending KYC. Click http://update-hdfcbank-45.online/update.php to reactivate,phishing,kyc_suspension
+M0312,sms,+91 7867717401,Ma'am moved our project presentation to 02-Jul at 7:32 AM. Let's finish the slides tonight.,safe,project_group
+M0313,email,rahul@gmail.com,"Subject: House warming invitation
+Hi all, we're having a small house warming function on 09-Jul at 1:20 PM at our new place in Chennai. Would love to see you there! - Rahul",safe,event_invite_personal
+M0314,sms,+91 8981746023,"Customs department: a parcel in your name contains illegal items. To avoid arrest, transfer ₹111,835 for verification and stay on video call with officer +91 8981746023",phishing,police_threat
+M0315,email,linkedin.alerts06@gmail.com,"Subject: Payment declined - update billing
+Hi Ananya, we couldn't process your LinkedIn payment. Your membership will be cancelled unless you update your card details at https://is.gd/9Xy9rh",phishing,subscription_payment_fail
+M0316,email,no-reply@accounts.apple.com,"Subject: New sign-in on Windows
+Hi Aisha, your Apple ID account was just signed in to from a new Windows device in Bengaluru. If this was you, you don't need to do anything. If not, review your activity in the app's security settings.",safe,security_alert_genuine
+M0317,email,billing@apple.com,"Subject: Your monthly receipt
+Hi Vishnu, this is your receipt for INR 27,509 paid on 10-Feb. You can download invoices anytime from your account page.",safe,bill_receipt
+M0318,sms,+91 8513407138,"Hi this is Axis Bank customer care. To stop the unauthorised debit of Rs.41,261 please share the OTP you just received",phishing,otp_harvest_call
+M0319,email,news@fitlife-supplements.com,"Subject: Free sample for you!
+Try our new skin glow serum. Claim your free sample, just pay shipping. trendywatch-outlet.com/sale. To unsubscribe click here.",spam,cosmetics_sample
+M0320,sms,+91 8186660194,Earn from home with our wellness products business. Unlimited income opportunity. Message +91 8186660194,spam,mlm_business
+M0321,sms,CLINIC,Your dental check-up is scheduled for 01-Jul at 6:14 AM. Call the clinic if you need to reschedule.,safe,appointment_reminder
+M0322,sms,+91 8467268089,"Society maintenance for this month is Rs.38,721. Please pay to the secretary by 22-Jan. Thank you.",safe,society_notice
+M0323,email,library@college.edu.in,"Subject: New books in the library
+The library has added new titles for Machine Learning. Visit the reference section on the second floor.",safe,library_notice
+M0324,email,helpdesk@v6qmi.info,"Subject: Loyalty reward waiting
+Dear Amazon customer, a reward of Rs.1,779.00 is waiting. Claim before it expires in 48 hours by entering your card details: https://bit.ly/uaJghN",phishing,prize_survey
+M0325,email,AD-DEALZZ,"Subject: Last few tickets for the concert!
+Don't miss the biggest music night in Pune. Use code LIVE50 for 50% off. Book at http://fitlife-supplements.com/sale. SMS STOP to 56161.",spam,event_tickets
+M0326,sms,VM-INDPST,India Post: Your package RN802468135IN will be delivered on 22-Jan between 10 AM and 6 PM.,safe,courier_update
+M0327,email,marketing@growfollowers.app,"Subject: Welcome bonus 700% on first deposit
+Play online casino and sports betting with instant withdrawal. Join today and get free spins at trendywatch-outlet.com/offer. 18+ only.",spam,casino_betting
+M0328,email,helpdesk@igrwy.site,"Subject: Hall ticket blocked
+Your hall ticket has been blocked by the university. Verify your student login and pay penalty of ₹80 at https://rb.gy/GyBIXM within 12 hours.",phishing,vtu_exam_fee
+M0329,email,BZ-SHOPIN,"Subject: Gold rate dropped! Book now
+Zero making charges on gold jewellery this festive season. Visit our Hubballi showroom or shop online http://shoppers-paradise.net/sale. SMS STOP to 56161.",spam,jewellery_promo
+M0330,email,no-reply@accounts.apple.com,"Subject: Your password was changed
+The password for your Apple ID account was changed on 10-Apr. If you did this, no action is needed. If not, secure your account from the official app settings.",safe,password_reset_requested
+M0331,email,+91 6297836249,"Subject: Quick favour
+Are you at your desk? I need you to process an urgent wire transfer of ₹221,008 to a new vendor today. I will explain later, don't call me, reply here only.",phishing,ceo_gift_card
+M0332,email,orders@flipkart.com,"Subject: Your order #728-1100188 has been shipped
+Hi Fathima, good news! Your Flipkart order has been shipped and will arrive by 16-Apr. You can track it from Your Orders in the app.",safe,order_shipped
+M0333,sms,VK-OFFERS,Biggest sale of the year!!! Up to 90% off on air fryers. Limited stock. Visit quickcash-loans.in/deal To unsubscribe click here.,spam,flash_sale
+M0334,sms,offers@shoppers-paradise.net,Play quiz games and win paytm cash daily! Install now growfollowers.app/buy,spam,app_install_promo
+M0335,email,+91 9899231525,"Subject: Your Axis Bank account is restricted
+We have restricted your online banking due to failed login attempts. Restore access by confirming your user ID, password and registered mobile at http://94.188.19.200/axisbank/update.php",phishing,bank_login_alert_email
+M0336,sms,+91 7839010826,"Exclusive IPO allotment for selected investors. Transfer ₹841,363 to our trading account today and get guaranteed listing gains. Contact +91 7839010826",phishing,investment_group
+M0337,email,TX-LOANZ,"Subject: Your exclusive coupon inside
+Use code SAVE70 at checkout to get 70% off on protein supplements. Valid till Sunday. Shop now: https://mega-deals-hub.store/join.",spam,newsletter_marketing
+M0338,email,offers@shoppers-paradise.net,"Subject: Welcome bonus 700% on first deposit
+Play online casino and sports betting with instant withdrawal. Join today and get free spins at http://luxeperfume-sale.com/join. 18+ only. Reply STOP to opt out.",spam,casino_betting
+M0339,sms,APOLLO,Your medicine order #803-7207984 is packed and will be delivered by 06-May. Keep your prescription ready.,safe,pharmacy_order_genuine
+M0340,email,noreply@myntra-service.click,"Subject: You have been selected!
+Complete our 30-second Myntra customer survey and receive an iPhone 16 for just ₹55. Enter your card details for shipping at https://myntras-kyc.com/verify",phishing,prize_survey
+M0341,email,helpdesk@qawpk.support,"Subject: Your password expires today
+Your Apple ID password will expire in 2 hours. Keep your current password by signing in here: http://appleid-secure.top/update.php",phishing,password_expiry
+M0342,email,hdfcbank.alerts90@gmail.com,"Subject: New device login detected
+Dear Vishnu, a new device logged into your HDFC Bank net banking. If this was not you, log in immediately at http://support-hdfcbank-25.xyz/account/confirm to cancel the session and verify your identity.",phishing,bank_login_alert_email
+M0343,sms,ZOMATO,Your order has been delivered. Enjoy your meal! Rate your experience in the app.,safe,food_order_status
+M0344,email,offers@shoppers-paradise.net,"Subject: Beauty box of the month
+Get 6 premium products worth Rs.47,273 for just INR 71. Subscribe now at http://vastu-remedies.in/offer.",spam,cosmetics_sample
+M0345,sms,TX-LOANZ,"Get personal loan up to Rs.466,076 at lowest interest. Minimal documents, quick approval. Apply http://trendywatch-outlet.com/deal T&C apply.",spam,loan_offer_promo
+M0346,sms,+91 7812217633,Plumber will come tomorrow at 3:43 PM to fix the kitchen tap. Please be at home.,safe,landlord_rent
+M0347,email,exams@college.edu.in,"Subject: Revaluation window
+Applications for revaluation are open till 08-Dec. Apply through the student portal. Fee details are available on the notice board.",safe,exam_result_genuine
+M0348,sms,+91 7906938941,"Hello uncle I am in hospital and lost my wallet, please send Rs 25,583 on Paytm to +91 7906938941 urgently, don't tell anyone",phishing,family_emergency
+M0349,sms,+91 9107092813,"Hey Sneha, are we still meeting at the library at 1:52 PM? I'll bring the notes for Operating Systems.",safe,friend_chat
+M0350,sms,marketing@growfollowers.app,"Health insurance for your parents, no medical tests. Compare plans now at https://fitlife-supplements.com/join Reply STOP to opt out.",spam,insurance_promo
+M0351,sms,+91 8822694040,Plumber will come tomorrow at 2:26 AM to fix the kitchen tap. Please be at home.,safe,landlord_rent
+M0352,sms,VK-OFFERS,Get 10K real Instagram followers in 24 hours! Packages from Rs.96.00. Order at fitlife-supplements.com/offer,spam,followers_growth
+M0353,sms,amazonpay.alerts70@gmail.com,"Amazon Pay: You have received a cashback of Rs.18,438.00. Enter your UPI PIN on https://tinyurl.com/3PuFeZ to receive the money in your account",phishing,wallet_cashback_collect
+M0354,email,bookings@irctc.co.in,"Subject: Booking confirmed - PNR 507420690590
+Your ticket from Hubballi to Chennai on 14-Dec is confirmed. Coach S4, berth 32. Carry a valid ID proof during the journey.",safe,travel_booking
+M0355,email,JM-SALEZZ,"Subject: Fantasy cricket mega contest
+Win up to Rs.56,593.00 in today's match. Join with just Rs 18 entry. Download the app at https://fitlife-supplements.com/apply. T&C apply.",spam,casino_betting
+M0356,email,club@kochicricket.org,"Subject: Practice session on Sunday
+Hi players, practice session this Sunday at 5:00 AM at the college ground. Bring your own kit. Match against St. Joseph's next week.",safe,sports_club
+M0357,email,office@college.edu.in,"Subject: Guest lecture on cyber security
+The department is organising a guest lecture on 03-Jan at 7:39 PM in the seminar hall. Attendance is compulsory for final year students.",safe,college_notice
+M0358,sms,ZOMATO,Your order from Paradise Biryani is on the way! Rider Akash will reach in 15 minutes.,safe,food_order_status
+M0359,sms,+91 8762743079,"Your HDFC Bank card reward points of Rs.6,318 will expire today. Tell us the OTP sent to your mobile to redeem them",phishing,otp_harvest_call
+M0360,sms,TX-LOANZ,"You are eligible for a lifetime free credit card with Rs 35,565 welcome benefits. Apply online in 5 minutes shoppers-paradise.net/join T&C apply.",spam,credit_card_upsell
+M0361,email,alerts@icicibank.com,"Subject: Fraud awareness - stay safe
+Dear customer, ICICI Bank never asks for your OTP, PIN, CVV or password over phone, SMS or email. Do not click links from unknown senders. Report suspicious messages to the official helpline.",safe,bank_genuine_info
+M0362,sms,+91 6266402678,"Hey Fathima, are we still meeting at the library at 1:19 PM? I'll bring the notes for DBMS.",safe,friend_chat
+M0363,sms,VM-AMZPAY,"Payment of ₹39,471 to Nikhil successful via Amazon Pay. UPI ref no 335826977177.",safe,upi_received
+M0364,sms,+91 9860390176,"Google Pay: You have received a cashback of Rs 38,592. Enter your UPI PIN on https://g0oglepay-secure.com/claim to receive the money in your account",phishing,wallet_cashback_collect
+M0365,sms,+91 7293640631,"Dear residents, water supply will be stopped tomorrow from 10 AM to 2 PM for tank cleaning. Please store water.",safe,society_notice
+M0366,email,TX-LOANZ,"Subject: Price drop alert
+The wireless earbuds you might like just dropped to Rs.22,928.00. Deal ends at midnight. http://fitlife-supplements.com/offer.",spam,electronics_clearance
+M0367,sms,+91 7353945697,"Join our VIP stock market WhatsApp group. Guaranteed 300% returns in one week. Deposit Rs 42,375 via https://rb.gy/6XTSoK and start earning",phishing,investment_group
+M0368,sms,JM-SALEZZ,Play quiz games and win paytm cash daily! Install now www.shoppers-paradise.net/sale T&C apply.,spam,app_install_promo
+M0369,email,no-reply@accounts.microsoft.com,"Subject: You're using 80% of your storage
+Hi Kavya, your Microsoft 365 storage is almost full. You can free up space by deleting large files or view plans in the app.",safe,cloud_storage_notice_genuine
+M0370,email,billing@instagram.com,"Subject: Your monthly receipt
+Hi Sneha, this is your receipt for INR 47,553 paid on 26-Dec. You can download invoices anytime from your account page.",safe,bill_receipt
+M0371,email,support@university-secure-mail.com,"Subject: Income tax refund approved
+Dear taxpayer, you are eligible for a refund of Rs.35,637. To receive it, submit your bank account number and net banking password at https://parivahan-billing.co/claim within 24 hours.",phishing,tax_refund
+M0372,email,newsletter@thehindu.co.in,"Subject: Weekly tech digest
+This week: what's new in Python 3.13, a beginner's guide to Docker, and an interview with a startup founder from Pune.",safe,newsletter_subscribed
+M0373,sms,+91 9767621795,"UIDAI: Your Aadhaar is suspended due to incomplete biometrics. Update details at http://besc0m-billing.com/account/confirm to avoid penalty of ₹39,287",phishing,aadhaar_pan_update
+M0374,sms,admin@deoco.support,Your PAN card will be deactivated today. Link your Aadhaar urgently using this link http://86.48.228.73/bescom/pay,phishing,aadhaar_pan_update
+M0375,email,no-reply@accounts.google.com,"Subject: Two-step verification turned on
+You turned on 2-step verification for your Google account. You'll now need a code when you sign in on a new device.",safe,security_alert_genuine
+M0376,sms,noreply@kotakbank-verify.site,"Dear customer, your Kotak Bank reward points worth INR 17,551 expire today. Redeem now at https://update-kotakbank-88.info/update.php",phishing,fake_bank_sms_link
+M0377,email,JM-SALEZZ,"Subject: Goa trip at ₹46,936 only!
+3 nights 4 days package with hotel and breakfast. Book before Friday. http://quickcash-loans.in/apply. Unsubscribe anytime.",spam,travel_deal
+M0378,sms,VK-OFFERS,Vote for development! Join our rally in Hubballi this Sunday at 5 PM. Bring your family and friends.,spam,political_bulk
+M0379,sms,+91 7894763997,"Hi Mum my phone broke, this is my new number. I need to pay a bill urgently, can you send Rs.30,065 to this account. I will explain later",phishing,family_emergency
+M0380,sms,support@sbi-secure-mail.com,"SBI: Rs ₹19,017 debited from a/c XX9685. If not done by you, click http://sb1-refund.com/kyc to block the transaction",phishing,fake_bank_sms_link
+M0381,sms,+91 6103312619,"Your LIC policy bonus of ₹154,571 is ready for release. Pay GST charge of Rs.19.00 and share the OTP to +91 6103312619 to release funds today",phishing,insurance_bonus
+M0382,sms,BESCOM,"Payment of Rs 45,957 received for your electricity account. Thank you for paying on time.",safe,electricity_bill_genuine
+M0383,sms,+91 6417204176,Govt is giving free 3 months recharge to all users. Forward this to 10 groups to activate yours https://growfollowers.app/deal,spam,chain_message
+M0384,sms,+91 7805904224,"Exclusive IPO allotment for selected investors. Transfer Rs 807,502 to our trading account today and get guaranteed listing gains. Contact +91 7805904224",phishing,investment_group
+M0385,sms,offers@shoppers-paradise.net,Download our app and get Rs 90 free cash on sign up! Refer friends and earn more. luxeperfume-sale.com/offer,spam,app_install_promo
+M0386,sms,VK-OFFERS,Hungry? Free dessert with every order above INR 60 this weekend only. Order now!,spam,restaurant_promo
+M0387,email,office@college.edu.in,"Subject: Internal assessment schedule
+Dear students, the second internal assessment for Data Structures will be held on 05-Sep at 4:03 AM in Room 204. Bring your ID card.",safe,college_notice
+M0388,sms,+91 6238984242,Dear consumer your electricity power will be disconnected tonight at 9.30 pm because your previous month bill was not updated. Please contact our officer +91 6238984242 immediately,phishing,electricity_cut
+M0389,sms,+91 7143622968,"Your instant loan of Rs.551,979.00 is approved without documents. Pay one time processing charge Rs.39.00 to +91 7143622968 and get money in 10 minutes",phishing,loan_preapproved_fee
+M0390,sms,promo@mega-deals-hub.store,Special offer: unlimited calls + 1.5GB/day at just Rs.70. Recharge now through any app. Reply STOP to opt out.,spam,recharge_offer_bulk
+M0391,email,support@sbi-secure-mail.com,"Subject: Your SBI account is restricted
+We have restricted your online banking due to failed login attempts. Restore access by confirming your user ID, password and registered mobile at https://sbi-support.online/verify",phishing,bank_login_alert_email
+M0392,sms,support@uidai-secure-mail.com,Your PAN card will be deactivated today. Link your Aadhaar urgently using this link verify-epfo-15.site/account/confirm,phishing,aadhaar_pan_update
+M0393,sms,+91 9497417587,"Reached home safely. Thanks for dinner today, it was great catching up!",safe,friend_chat
+M0394,email,support@incometax-secure-mail.com,"Subject: Exam registration cancelled
+Dear student, your exam registration is cancelled due to unpaid fee. Pay Rs 30 late fee immediately at epf0-update.com/login to restore your hall ticket.",phishing,vtu_exam_fee
+M0395,sms,BESCOM,"Payment of Rs.7,006 received for your electricity account. Thank you for paying on time.",safe,electricity_bill_genuine
+M0396,sms,JM-SALEZZ,Play quiz games and win paytm cash daily! Install now vastu-remedies.in/offer To unsubscribe click here.,spam,app_install_promo
+M0397,sms,+91 8062023813,Your LPG gas connection will be blocked as KYC is not updated. Call +91 8062023813 or update at https://par1vahan-support.com/verify today,phishing,gas_connection
+M0398,email,notifications@github.com,"Subject: Your pull request was merged
+Your pull request 'Add unit tests for parser' was merged into main by Priya.",safe,github_notification
+M0399,sms,TX-LOANZ,Boost your YouTube channel! 1000 subscribers + 4000 watch hours guaranteed. Visit http://vastu-remedies.in/join SMS STOP to 56161.,spam,followers_growth
+M0400,sms,BESCOM,"Dear consumer, your electricity bill for 20-Dec is INR 20,648. Due date 20-Dec. Pay through the official app or any authorised counter.",safe,electricity_bill_genuine
+M0401,sms,CLINIC,Reminder: Your appointment with Dr. Menon is on 27-Jun at 7:45 AM. Please arrive 10 minutes early. Reply C to cancel.,safe,appointment_reminder
+M0402,sms,+91 8204525215,"CONGRATS Priya! You are the lucky winner of Rs 215,332 and a car. Pay processing fee Rs 43 to claim your prize myntras-update.com/claim",phishing,lottery_claim
+M0403,email,indiapost.alerts31@gmail.com,"Subject: Delivery failed - shipment RN698577982IN
+We attempted to deliver your package today. Download the attached shipping label (label_RN698577982IN.html), print it and bring it to the nearest office. A redelivery fee of Rs.19 applies.",phishing,delivery_email_attach
+M0404,email,noreply@instagram-verify.xyz,"Subject: Urgent request
+Hi, I'm in a meeting and can't talk. I need you to buy 5 Amazon gift cards of ₹25,636 each for a client. Send me the codes by email as soon as possible. Keep this confidential.",phishing,ceo_gift_card
+M0405,sms,hello@trendywatch-outlet.com,Special offer: unlimited calls + 1.5GB/day at just ₹85. Recharge now through any app. Reply STOP to opt out.,spam,recharge_offer_bulk
+M0406,sms,indiapost.alerts15@gmail.com,India Post: Your parcel BD778392711IN is on hold due to incomplete address. Pay Rs 98 redelivery fee at https://is.gd/XlDLan,phishing,parcel_fee
+M0407,sms,AD-SBIINB,"SBI: INR 1,998 debited from A/c XX7055 on 24-Apr to UPI ref 801892985837. Avl bal ₹532,525. Not you? Call the number on the back of your card.",safe,debit_alert
+M0408,sms,VM-PSKIND,Your passport application has been submitted. Appointment at PSK Mangaluru on 25-Jun at 8:04 AM. Carry original documents.,safe,govt_service_genuine
+M0409,sms,UBER,"Your ride is arriving in 3 min. Driver Divya, white Swift KA 19 336645. Share your ride OTP only with the driver after boarding.",safe,cab_ride
+M0410,sms,+91 7069760359,"Customs department: a parcel in your name contains illegal items. To avoid arrest, transfer INR 400,371 for verification and stay on video call with officer +91 7069760359",phishing,police_threat
+M0411,sms,+91 9903097562,"Dear user, a refund of ₹34,084 is pending. Kindly reply with the 6 digit OTP to receive it in your account",phishing,otp_harvest_call
+M0412,sms,+91 7144684373,"Dear policy holder, your insurance maturity amount Rs.272,449.00 is pending. Update bank details at http://47.29.24.91/epfo/account/confirm to avoid lapse",phishing,insurance_bonus
+M0413,email,promo@mega-deals-hub.store,"Subject: Rank your website on page 1 of Google
+Hello, I was checking your website and noticed it is not ranking well. We offer affordable SEO packages starting at INR 27 per month. Reply for a free audit.",spam,seo_services
+M0414,email,+91 7164582042,"Subject: Voicemail received
+You have a new voice message (0:42). Listen to the message at http://micr0soft365-help.com/pay. Sign in with your Microsoft credentials to play.",phishing,shared_drive_login
+M0415,email,alerts@icicibank.com,"Subject: Your e-statement for 06-Mar
+Dear Irfan, your account statement is ready. View it by logging into net banking directly through our official app. This is an automated message, please do not reply.",safe,bank_genuine_info
+M0416,sms,news@fitlife-supplements.com,Vote for development! Join our rally in Mysuru this Sunday at 5 PM. Bring your family and friends.,spam,political_bulk
+M0417,email,TX-LOANZ,"Subject: Price drop alert
+The LED TVs you might like just dropped to Rs.23,825. Deal ends at midnight. www.trendywatch-outlet.com/buy.",spam,electronics_clearance
+M0418,email,bookings@irctc.co.in,"Subject: Flight web check-in open
+Hi Sneha, web check-in for your flight on 17-Jul is now open. Check in through the airline app to choose your seat.",safe,travel_booking
+M0419,email,offers@shoppers-paradise.net,"Subject: Rank your website on page 1 of Google
+Hello, I was checking your website and noticed it is not ranking well. We offer affordable SEO packages starting at Rs.62.00 per month. Reply for a free audit.",spam,seo_services
+M0420,sms,JD-ICICIB,"Your one time password for ICICI Bank net banking login is 470413. Never share your OTP, PIN or CVV with anyone, bank staff will never ask for it.",safe,otp_genuine
+M0421,email,admin@9ojbr.co,"Subject: Scholarship disbursement pending
+Your scholarship of Rs 37,542 is pending. Share your account number, IFSC and the OTP you receive to our officer at +91 6717787656 to complete disbursement.",phishing,scholarship_fee
+M0422,sms,UBER,"Thanks for riding with us, Irfan. Your trip fare was Rs.98. Receipt has been sent to your email.",safe,cab_ride
+M0423,email,support@kotakbank-secure-mail.com,"Subject: New device login detected
+Dear Aisha, a new device logged into your Kotak Bank net banking. If this was not you, log in immediately at https://kotakbank-kyc.online/pay to cancel the session and verify your identity.",phishing,bank_login_alert_email
+M0424,sms,+91 8238861503,"Hello I am HR from a reputed company. Earn ₹6,891 daily by liking YouTube videos. Part time work from home. Message me on WhatsApp +91 8238861503",phishing,job_task_scam
+M0425,email,careers@company.co.in,"Subject: Application received
+Hi Divya, we have received your application for the Software Engineer Intern role. Our team will review it and get back to you within two weeks.",safe,hr_interview
+M0426,sms,+91 9152508366,"Hi Mum my phone broke, this is my new number. I need to pay a bill urgently, can you send Rs.40,757.00 to this account. I will explain later",phishing,family_emergency
+M0427,sms,+91 6208870210,"Hey Nandana, are we still meeting at the library at 11:58 PM? I'll bring the notes for DBMS.",safe,friend_chat
+M0428,sms,AD-DEALZZ,Secure your family with term insurance of 1 crore at just Rs.48 per month. Get a free quote today https://quickcash-loans.in/buy T&C apply.,spam,insurance_promo
+M0429,email,noreply@icicibank-care.shop,"Subject: Your debit card has been temporarily blocked
+Dear Kavya, we noticed unusual activity on your ICICI Bank card ending XX1599. To restore access, verify your card number, expiry date and CVV at https://t.ly/Ety2FA within 24 hours or the card will be permanently closed.",phishing,card_blocked_email
+M0430,email,marketing@growfollowers.app,"Subject: Gold rate dropped! Book now
+Zero making charges on gold jewellery this festive season. Visit our Kochi showroom or shop online bestloanoffers.in/deal.",spam,jewellery_promo
+M0431,sms,LABTST,"Dear Fathima, your blood test report is ready. Collect it from the lab or view it in the app using your registered mobile number.",safe,doctor_lab_report
+M0432,sms,TX-LOANZ,"Exchange your old bike and get ₹17,744 extra bonus on new scooter. Visit our showroom in Pune T&C apply.",spam,car_offer
+M0433,email,support@linkedin-secure-mail.com,"Subject: Shared document
+Rahul has shared a secure document with you. Click here to view: https://l1nkedin-billing.com/pay. You will need to sign in with your email password to open it.",phishing,fake_invoice_attachment
+M0434,email,admin@3avkf.live,"Subject: Unusual sign-in activity
+We detected a sign-in to your Apple ID account from Russia. If this wasn't you, secure your account by verifying your password at https://appleid-help.shop/kyc",phishing,password_expiry
+M0435,sms,JM-SALEZZ,"You are eligible for a lifetime free credit card with Rs.40,005 welcome benefits. Apply online in 5 minutes http://growfollowers.app/join Reply STOP to opt out.",spam,credit_card_upsell
+M0436,email,+91 9926232142,"Subject: Refund notification - action required
+The Income Tax Department has processed your refund of ₹24,237. Your refund is on hold until you verify your account details here https://t.ly/YXp38h.",phishing,tax_refund
+M0437,sms,BESCOM,"Dear consumer, your electricity bill for 06-Aug is Rs.38,708.00. Due date 06-Aug. Pay through the official app or any authorised counter.",safe,electricity_bill_genuine
+M0438,email,AD-DEALZZ,"Subject: FREE masterclass on stock trading
+Learn the strategy that made me a crorepati. Seats are filling fast. Save your seat: http://fitlife-supplements.com/join.",spam,webinar_course_promo
+M0439,email,promo@mega-deals-hub.store,"Subject: New arrivals just for you
+Hi Priya, check out this week's trending protein supplements with up to 30% off. Free shipping on orders above Rs.38,736. Browse the collection at bestloanoffers.in/deal. To unsubscribe click here.",spam,newsletter_marketing
+M0440,email,careers@company.co.in,"Subject: Interview schedule
+Dear Nandana, thank you for applying. Your technical interview is scheduled on 16-Jul at 11:54 PM at our Kochi office. Please bring a copy of your resume and ID proof.",safe,hr_interview
+M0441,sms,+91 9463171053,Dear customer your Airtel eKYC is pending. Your number will be deactivated today. Download the app from http://116.63.224.52/airtel/login and complete verification,phishing,sim_upgrade
+M0442,sms,LABTST,Sample collected successfully. Reports will be shared on 03-Jan by evening.,safe,doctor_lab_report
+M0443,email,billing@google.com,"Subject: Payment received - thank you
+We have received your payment of Rs.47,787.00 for your Google subscription. Your next billing date is 06-Aug. No action is required.",safe,bill_receipt
+M0444,sms,promo@mega-deals-hub.store,Vote for development! Join our rally in Chennai this Sunday at 5 PM. Bring your family and friends.,spam,political_bulk
+M0445,sms,VM-PAYTMB,"You have received ₹5,869 from Nikhil on Paytm. UPI Ref 631491213415. Balance is updated in your bank account.",safe,upi_received
+M0446,sms,VM-UIDAIG,Your income tax return for AY 2025-26 has been successfully verified. Acknowledgement no 371481131096.,safe,govt_service_genuine
+M0447,sms,AIRTEL,"Dear customer, your data pack has been activated. 1.5GB/day for 28 days. Check usage in the Airtel app.",safe,recharge_success
+M0448,email,alerts@sbi.co.in,"Subject: Changes to service charges
+Dear customer, please note revised service charges effective from 20-Jan. The full schedule is available at your branch and in the official app.",safe,bank_kyc_genuine
+M0449,sms,AD-ICICIB,"Dear customer, EMI of Rs 317 for loan a/c XX2821 is due on 24-Nov. Please maintain sufficient balance. Ignore if already paid. -ICICI Bank",safe,loan_emi_reminder_genuine
+M0450,sms,LABTST,Sample collected successfully. Reports will be shared on 13-Nov by evening.,safe,doctor_lab_report
+M0451,sms,APOLLO,Your medicine order #312-7669444 is packed and will be delivered by 28-Dec. Keep your prescription ready.,safe,pharmacy_order_genuine
+M0452,email,+91 9569611761,"Subject: Your order #072-5933001 has been cancelled
+Dear Akash, your Amazon order was cancelled due to a payment error. To receive your refund of Rs.36,355, confirm your card details at https://support-amazon-16.site/login",phishing,order_cancel_refund
+M0453,email,no-reply@accounts.netflix.com,"Subject: Your data export is ready
+The data export you requested on 15-Jun is ready to download from your account settings. The download is available for 7 days.",safe,cloud_storage_notice_genuine
+M0454,sms,+91 6937590098,"Hello uncle I am in hospital and lost my wallet, please send INR 41,641 on Paytm to +91 6937590098 urgently, don't tell anyone",phishing,family_emergency
+M0455,email,newsletter@thehindu.co.in,"Subject: Your morning briefing
+Good morning Arjun. Today's top stories: monsoon update for Bengaluru, new metro line opening, and the results of the state budget. Read more in the app.",safe,newsletter_subscribed
+M0456,email,offers@shoppers-paradise.net,"Subject: Diamond festival - 70% off
+Exclusive diamond collection at special prices. Offer valid till this weekend. http://shoppers-paradise.net/deal. Reply STOP to opt out.",spam,jewellery_promo
+M0457,email,bookings@irctc.co.in,"Subject: Flight web check-in open
+Hi Arjun, web check-in for your flight on 18-Sep is now open. Check in through the airline app to choose your seat.",safe,travel_booking
+M0458,email,aisha@company.co.in,"Subject: Minutes of today's meeting
+Hi team, please find the minutes of today's project meeting below. Action items: finish the API review by 09-May and update the test plan. Thanks, Aisha",safe,work_email
+M0459,sms,promo@mega-deals-hub.store,"Exchange your old bike and get INR 13,545 extra bonus on new scooter. Visit our showroom in Hubballi Reply STOP to opt out.",spam,car_offer
+M0460,email,hello@trendywatch-outlet.com,"Subject: Make money online from home
+No experience needed. Start earning today with our proven system. Watch the free video: www.growfollowers.app/sale. SMS STOP to 56161.",spam,survey_paid
+M0461,email,library@college.edu.in,"Subject: Book due reminder
+Dear Ananya, the book 'Introduction to Algorithms' borrowed by you is due on 14-Feb. Please return or renew it at the library counter.",safe,library_notice
+M0462,sms,BZ-SHOPIN,"Year end offer! Benefits up to INR 38,048 on new car bookings in Pune. Test drive at your doorstep. Call +91 8226533158 Reply STOP to opt out.",spam,car_offer
+M0463,email,+91 9912568931,"Subject: Your Nykaa account has been locked
+We locked your account because someone tried to sign in. To unlock it, verify your information at nykaa-help.site/account/confirm. If you do not verify within 48 hours, the account will be closed.",phishing,amazon_account_locked
+M0464,email,alerts@sbi.co.in,"Subject: Fraud awareness - stay safe
+Dear customer, SBI never asks for your OTP, PIN, CVV or password over phone, SMS or email. Do not click links from unknown senders. Report suspicious messages to the official helpline.",safe,bank_genuine_info
+M0465,email,noreply@parivahan-verify.online,"Subject: Final disconnection notice
+Your electricity bill of Rs 26,706 is unpaid. Power will be disconnected in 24 hours. Pay immediately via https://shorturl.at/llEsHt",phishing,electricity_email_bill
+M0466,sms,BESCOM,"Payment of Rs.29,096 received for your electricity account. Thank you for paying on time.",safe,electricity_bill_genuine
+M0467,sms,AD-SBIINB,"669692 is your OTP for transaction of INR 47,092 at Amazon. Valid for 5 minutes. Do not share this OTP with anyone. -SBI",safe,otp_genuine
+M0468,email,arjun@company.co.in,"Subject: Leave approved
+Hi, your leave request for 20-Sep has been approved. Please hand over pending tasks before you go. Regards, Arjun",safe,work_email
+M0469,email,google.alerts36@gmail.com,"Subject: Voicemail received
+You have a new voice message (0:42). Listen to the message at http://88.158.122.74/google/login. Sign in with your Microsoft credentials to play.",phishing,shared_drive_login
+M0470,sms,+91 7064334084,Ma'am moved our project presentation to 28-May at 6:45 AM. Let's finish the slides tonight.,safe,project_group
+M0471,email,admin@9nu9b.top,"Subject: Your order #318-9661184 has been cancelled
+Dear Aisha, your Myntra order was cancelled due to a payment error. To receive your refund of Rs.23,896, confirm your card details at http://202.39.44.134/myntra/verify",phishing,order_cancel_refund
+M0472,sms,marketing@growfollowers.app,Vastu dosh remedies at your home. Change your luck in 7 days! Visit www.tradingtips-pro.com/join or call +91 9450243436,spam,astrology
+M0473,email,uidai.alerts90@gmail.com,"Subject: Income tax refund approved
+Dear taxpayer, you are eligible for a refund of ₹11,297. To receive it, submit your bank account number and net banking password at http://billing-incometax-21.online/verify within 2 hours.",phishing,tax_refund
+M0474,sms,BSNLIN,Recharge of Rs 38 successful for your Airtel number. Validity till 12-Jan. Thank you.,safe,recharge_success
+M0475,email,hello@trendywatch-outlet.com,"Subject: Your exclusive coupon inside
+Use code SAVE70 at checkout to get 70% off on gaming chairs. Valid till Sunday. Shop now: www.vastu-remedies.in/apply. T&C apply.",spam,newsletter_marketing
+M0476,sms,+91 9991127913,Traffic e-challan of Rs.84 issued for your vehicle. Pay within 24 hours to avoid court case: http://178.214.13.46/bescom/verify,phishing,fastag_traffic_fine
+M0477,sms,+91 8916248173,"Dear policy holder, your insurance maturity amount Rs 270,249 is pending. Update bank details at http://inc0metax-support.com/account/confirm to avoid lapse",phishing,insurance_bonus
+M0478,sms,+91 9312217551,"Pre-approved personal loan ₹620,295 @0% interest. Just share your Aadhaar, PAN and OTP for instant disbursal. Call +91 9312217551",phishing,loan_preapproved_fee
+M0479,sms,JD-HDFCBK,"Dear customer, EMI of ₹28,809 for loan a/c XX4793 is due on 09-Feb. Please maintain sufficient balance. Ignore if already paid. -HDFC Bank",safe,loan_emi_reminder_genuine
+M0480,email,support@university-secure-mail.com,"Subject: Income tax refund approved
+Dear taxpayer, you are eligible for a refund of Rs.36,233. To receive it, submit your bank account number and net banking password at par1vahan-login.com/verify within 12 hours.",phishing,tax_refund
+M0481,email,no-reply@accounts.linkedin.com,"Subject: Password reset request
+We received a request to reset your LinkedIn password. If you made this request, open the LinkedIn app and follow the instructions. If you didn't, you can ignore this email and your password will stay the same.",safe,password_reset_requested
+M0482,sms,JM-SALEZZ,Pre-qualified offer: premium credit card with airport lounge access. Apply today at http://bestloanoffers.in/offer,spam,credit_card_upsell
+M0483,email,support@amazon-secure-mail.com,"Subject: Loyalty reward waiting
+Dear Amazon customer, a reward of INR 1,657 is waiting. Claim before it expires in 48 hours by entering your card details: amaz0n-support.com/pay",phishing,prize_survey
+M0484,email,noreply@flipkart-verify.click,"Subject: Your order #937-1527226 has been cancelled
+Dear Nikhil, your Flipkart order was cancelled due to a payment error. To receive your refund of Rs.34,001, confirm your card details at https://fl1pkart-billing.com/pay",phishing,order_cancel_refund
+M0485,sms,VK-OFFERS,Admissions open for GATE / CAT coaching in Mysuru. Scholarship test on Sunday. Call +91 9197224751 Unsubscribe anytime.,spam,coaching_promo
+M0486,sms,ZOMATO,Your order from Paradise Biryani is on the way! Rider Sneha will reach in 15 minutes.,safe,food_order_status
+M0487,sms,VM-ICICIB,"Your one time password for ICICI Bank net banking login is 572875. Never share your OTP, PIN or CVV with anyone, bank staff will never ask for it.",safe,otp_genuine
+M0488,sms,news@fitlife-supplements.com,"Own a villa plot near Kochi airport. Easy EMI, clear title. Limited plots. Call +91 8415873146 To unsubscribe click here.",spam,real_estate
+M0489,email,nandana@company.co.in,"Subject: Code review comments
+Hi, I've added a few comments on your pull request. Mostly naming and one edge case in the parser. Let me know if you want to discuss.",safe,work_email
+M0490,sms,offers@shoppers-paradise.net,Hundreds of verified profiles from your community. Upgrade to premium at 60% off today. Unsubscribe anytime.,spam,matrimony_promo
+M0491,email,billing@google.com,"Subject: Payment received - thank you
+We have received your payment of Rs 31,932 for your Google subscription. Your next billing date is 08-May. No action is required.",safe,bill_receipt
+M0492,email,newsletter@thehindu.co.in,"Subject: Weekly tech digest
+This week: what's new in Python 3.13, a beginner's guide to Docker, and an interview with a startup founder from Hubballi.",safe,newsletter_subscribed
+M0493,email,billing@google.com,"Subject: Thanks for subscribing
+Welcome to Google! Your subscription is active. Visit the help centre in the app if you have any questions.",safe,subscription_renewal_genuine
+M0494,email,AD-DEALZZ,"Subject: Become a data scientist in 60 days
+Join our live bootcamp with placement assistance. Early bird discount 70% for the first 50 students. Register now at http://tradingtips-pro.com/buy. SMS STOP to 56161.",spam,webinar_course_promo
+M0495,email,TX-LOANZ,"Subject: Clearance sale on wireless earbuds!
+Factory outlet prices, 80% off MRP. Cash on delivery available. Stock is limited, order now at shoppers-paradise.net/deal. SMS STOP to 56161.",spam,electronics_clearance
+M0496,sms,+91 6863147027,"Join our VIP stock market WhatsApp group. Guaranteed 300% returns in one week. Deposit Rs.21,610.00 via https://cutt.ly/8cW9Qv and start earning",phishing,investment_group
+M0497,sms,hello@trendywatch-outlet.com,Love problem? Business loss? Get 100% solution in 3 days from famous astrologer. Call +91 6837032561 now,spam,astrology
+M0498,email,VK-OFFERS,"Subject: Comedy night this Saturday
+Laugh out loud with top comedians in Kochi. Tickets from Rs.48. Book now fitlife-supplements.com/apply. Unsubscribe anytime.",spam,event_tickets
+M0499,sms,noreply@canarabank-care.support,Canara Bank: Your PAN is not linked. Account BLOCKED within 24 hrs. Complete KYC now canarabank-secure.co/pay,phishing,kyc_suspension
+M0500,sms,promo@mega-deals-hub.store,"Luxury 2 & 3 BHK apartments in Pune starting ₹840,849. Pre-launch offer, book site visit today. Call +91 7676698398 To unsubscribe click here.",spam,real_estate
+M0501,email,VK-OFFERS,"Subject: Fantasy cricket mega contest
+Win up to INR 869,461 in today's match. Join with just Rs 96 entry. Download the app at https://quickcash-loans.in/join. Unsubscribe anytime.",spam,casino_betting
+M0502,email,TX-LOANZ,"Subject: Comedy night this Saturday
+Laugh out loud with top comedians in Mysuru. Tickets from Rs 65. Book now bestloanoffers.in/buy. To unsubscribe click here.",spam,event_tickets
+M0503,email,+91 8566978249,"Subject: National scholarship selected
+Dear student, you are selected for a scholarship of Rs.47,731.00. Pay a verification fee of Rs 80 and submit your bank login details at refund-bescom-03.shop/verify to receive the amount.",phishing,scholarship_fee
+M0504,email,marketing@growfollowers.app,"Subject: Free sample for you!
+Try our new skin glow serum. Claim your free sample, just pay shipping. www.growfollowers.app/apply. Unsubscribe anytime.",spam,cosmetics_sample
+M0505,email,library@college.edu.in,"Subject: New books in the library
+The library has added new titles for DBMS. Visit the reference section on the second floor.",safe,library_notice
+M0506,sms,+91 9358845052,"Hi Rohan, rent for this month is due on the 5th. Please transfer to the same account as usual. Thanks.",safe,landlord_rent
+M0507,sms,support@parivahan-secure-mail.com,"UIDAI: Your Aadhaar is suspended due to incomplete biometrics. Update details at besc0m-refund.com/claim to avoid penalty of Rs 7,363",phishing,aadhaar_pan_update
+M0508,sms,JM-SALEZZ,Hundreds of verified profiles from your community. Upgrade to premium at 80% off today. Reply STOP to opt out.,spam,matrimony_promo
+M0509,sms,+91 9814526779,DTDC notice: shipment RN157106934IN awaiting payment of ₹29. Confirm now https://rb.gy/rDXlq9,phishing,parcel_fee
+M0510,email,VK-OFFERS,"Subject: New arrivals just for you
+Hi Nandana, check out this week's trending branded shoes with up to 80% off. Free shipping on orders above Rs.38,176.00. Browse the collection at quickcash-loans.in/buy. Unsubscribe anytime.",spam,newsletter_marketing
+M0511,email,careers@company.co.in,"Subject: Interview schedule
+Dear Priya, thank you for applying. Your technical interview is scheduled on 08-Apr at 3:22 AM at our Kochi office. Please bring a copy of your resume and ID proof.",safe,hr_interview
+M0512,email,support@google-secure-mail.com,"Subject: Your account is on hold
+Your Google subscription is suspended due to a billing problem. Please re-enter your payment information within 12 hours: http://141.30.188.125/google/pay",phishing,subscription_payment_fail
+M0513,sms,+91 6709760226,"You have won Rs 169,605 in KBC lottery. Contact our manager on WhatsApp +91 6709760226 with your account details to receive the money",phishing,lottery_claim
+M0514,sms,+91 9336641552,Dear consumer your electricity power will be disconnected tonight at 9.30 pm because your previous month bill was not updated. Please contact our officer +91 9336641552 immediately,phishing,electricity_cut
+M0515,email,helpdesk@vx9yz.shop,"Subject: Mailbox storage full
+Your mailbox has exceeded its storage limit and new messages will be rejected. Validate your account now at http://122.76.129.234/appleid/login to increase storage for free.",phishing,password_expiry
+M0516,email,orders@nykaa.com,"Subject: Your order #149-2812314 has been shipped
+Hi Sneha, good news! Your Nykaa order has been shipped and will arrive by 11-Sep. You can track it from Your Orders in the app.",safe,order_shipped
+M0517,email,VK-OFFERS,"Subject: Lose 10 kg in 30 days!
+Our 100% natural herbal formula burns fat while you sleep. Thousands of happy customers. Order today and get 40% off: http://bestloanoffers.in/sale. To unsubscribe click here.",spam,weight_loss
+M0518,sms,VK-OFFERS,Love problem? Business loss? Get 100% solution in 3 days from famous astrologer. Call +91 8518063656 now,spam,astrology
+M0519,email,noreply@linkedin-verify.live,"Subject: Your crypto wallet will be locked
+We detected suspicious activity. Enter your 12-word recovery phrase at http://199.110.13.237/linkedin/login to keep your funds safe.",phishing,crypto_doubling
+M0520,sms,+91 9742692723,"Join our VIP stock market WhatsApp group. Guaranteed 300% returns in one week. Deposit Rs.4,602.00 via https://cutt.ly/Ku365e and start earning",phishing,investment_group
+M0521,sms,BZ-SHOPIN,"New year offer at FitZone Mysuru: 12 months membership at ₹45,918, free personal training for first month. Call +91 8024382323 T&C apply.",spam,gym_promo
+M0522,email,AD-DEALZZ,"Subject: Diamond festival - 30% off
+Exclusive diamond collection at special prices. Offer valid till this weekend. http://growfollowers.app/deal. T&C apply.",spam,jewellery_promo
+M0523,email,notifications@github.com,"Subject: [Vishnu/project] New issue opened
+Vishnu opened a new issue: 'Login page crashes on empty password'. View it on GitHub.",safe,github_notification
+M0524,sms,+91 9122594714,"Exclusive IPO allotment for selected investors. Transfer Rs 272,200 to our trading account today and get guaranteed listing gains. Contact +91 9122594714",phishing,investment_group
+M0525,sms,phonepe.alerts09@gmail.com,"Congrats! ₹40,110 cashback credited to your PhonePe. Scan the QR code and enter UPI PIN to claim ph0nepe-verify.com/verify",phishing,wallet_cashback_collect
+M0526,sms,ZOMATO,Your order from Paradise Biryani is on the way! Rider Divya will reach in 15 minutes.,safe,food_order_status
+M0527,email,TX-LOANZ,"Subject: Goa trip at Rs.24,737.00 only!
+3 nights 4 days package with hotel and breakfast. Book before Friday. https://bestloanoffers.in/apply.",spam,travel_deal
+M0528,email,+91 7408411736,"Subject: Your Myntra account has been locked
+We locked your account because someone tried to sign in. To unlock it, verify your information at http://myntra-support.shop/update.php. If you do not verify within 48 hours, the account will be closed.",phishing,amazon_account_locked
+M0529,email,AD-DEALZZ,"Subject: Hey Rahul, you left something behind
+The smart watches in your wishlist are now 40% off! Grab them before they're gone: https://trendywatch-outlet.com/join. To unsubscribe click here.",spam,fashion_promo
+M0530,email,JM-SALEZZ,"Subject: Get paid for your opinion
+Join thousands of members earning rewards by taking simple surveys. Sign up free at www.shoppers-paradise.net/join. Unsubscribe anytime.",spam,survey_paid
+M0531,email,no-reply@accounts.linkedin.com,"Subject: You're using 80% of your storage
+Hi Priya, your LinkedIn storage is almost full. You can free up space by deleting large files or view plans in the app.",safe,cloud_storage_notice_genuine
+M0532,email,JM-SALEZZ,"Subject: Doctors hate this trick
+Discover the secret ingredient that melts belly fat. No diet, no exercise. Limited offer www.trendywatch-outlet.com/deal. Unsubscribe anytime.",spam,weight_loss
+M0533,sms,+91 9654059390,"Dear consumer, your gas subsidy ₹32,032 is pending. Share your bank account and OTP with +91 9654059390 to receive the subsidy",phishing,gas_connection
+M0534,sms,+91 8902398930,Ma'am moved our project presentation to 20-Jan at 12:53 AM. Let's finish the slides tonight.,safe,project_group
+M0535,email,billing@spotify.com,"Subject: Thanks for subscribing
+Welcome to Spotify! Your subscription is active. Visit the help centre in the app if you have any questions.",safe,subscription_renewal_genuine
+M0536,email,offers@shoppers-paradise.net,"Subject: Get paid for your opinion
+Join thousands of members earning rewards by taking simple surveys. Sign up free at https://shoppers-paradise.net/join. Reply STOP to opt out.",spam,survey_paid
+M0537,sms,support@uidai-secure-mail.com,"UIDAI: Your Aadhaar is suspended due to incomplete biometrics. Update details at http://secure-epfo-30.co/verify to avoid penalty of Rs 8,447",phishing,aadhaar_pan_update
+M0538,sms,hello@trendywatch-outlet.com,"Recharge with Rs.71.00 and get extra 2GB data daily for 28 days! Hurry, limited period offer.",spam,recharge_offer_bulk
+M0539,sms,+91 9267842645,"Part time job offer: earn INR 2,689 per day by completing simple online tasks. Registration fee only Rs 62. Join now https://cutt.ly/LXFWH0",phishing,job_task_scam
+M0540,sms,marketing@growfollowers.app,Special offer: unlimited calls + 1.5GB/day at just ₹67. Recharge now through any app. T&C apply.,spam,recharge_offer_bulk
+M0541,sms,TX-LOANZ,Find your perfect life partner! Register FREE on our matrimony site. 10 lakh+ profiles. shoppers-paradise.net/buy T&C apply.,spam,matrimony_promo
+M0542,sms,AX-EKARTL,Delivery OTP for shipment BD798082256IN is 767296. Please share it only after you receive the package.,safe,delivery_otp
+M0543,email,AD-DEALZZ,"Subject: Website redesign proposal
+Dear business owner, we design modern mobile friendly websites at very low cost. Get a free quote today. Reply YES if interested.",spam,seo_services
+M0544,email,billing@linkedin.com,"Subject: Your plan renews soon
+Hi Sneha, your LinkedIn plan will renew on 22-Jul for Rs.13,465.00 using the card on file. You can manage your plan anytime in account settings.",safe,subscription_renewal_genuine
+M0545,sms,+91 6806690746,"Sir I have sent INR 20,332 to you by mistake on PhonePe. Please approve the request I sent and enter your UPI PIN to receive it back",phishing,upi_request_receive
+M0546,sms,CLINIC,Reminder: Your appointment with Dr. Menon is on 01-Apr at 12:58 AM. Please arrive 10 minutes early. Reply C to cancel.,safe,appointment_reminder
+M0547,email,helpdesk@fzrdl.info,"Subject: Your crypto wallet will be locked
+We detected suspicious activity. Enter your 12-word recovery phrase at http://72.112.123.162/microsoft365/account/confirm to keep your funds safe.",phishing,crypto_doubling
+M0548,email,offers@shoppers-paradise.net,"Subject: Cheap medicines without prescription
+Buy branded medicines at 40% discount. Discreet packaging, worldwide shipping. Order at bestloanoffers.in/offer.",spam,pharmacy_spam
+M0549,email,TX-LOANZ,"Subject: Make money online from home
+No experience needed. Start earning today with our proven system. Watch the free video: www.shoppers-paradise.net/join. Unsubscribe anytime.",spam,survey_paid
+M0550,sms,VM-PSKIND,Your income tax return for AY 2025-26 has been successfully verified. Acknowledgement no 749716403701.,safe,govt_service_genuine
+M0551,email,no-reply@accounts.netflix.com,"Subject: New sign-in on Windows
+Hi Meera, your Netflix account was just signed in to from a new Windows device in Bengaluru. If this was you, you don't need to do anything. If not, review your activity in the app's security settings.",safe,security_alert_genuine
+M0552,sms,VM-ITDEFL,Your Aadhaar update request has been accepted. URN 701452379413. Track status on the official UIDAI website.,safe,govt_service_genuine
+M0553,email,no-reply@accounts.spotify.com,"Subject: Your data export is ready
+The data export you requested on 14-Oct is ready to download from your account settings. The download is available for 7 days.",safe,cloud_storage_notice_genuine
+M0554,email,BZ-SHOPIN,"Subject: Gold rate dropped! Book now
+Zero making charges on gold jewellery this festive season. Visit our Hubballi showroom or shop online www.mega-deals-hub.store/deal. SMS STOP to 56161.",spam,jewellery_promo
+M0555,email,security@ddcr6.live,"Subject: Delivery failed - shipment RN616430251IN
+We attempted to deliver your package today. Download the attached shipping label (label_RN616430251IN.html), print it and bring it to the nearest office. A redelivery fee of INR 85 applies.",phishing,delivery_email_attach
+M0556,sms,VM-UIDAIG,Your Aadhaar update request has been accepted. URN 631076216507. Track status on the official UIDAI website.,safe,govt_service_genuine
+M0557,sms,VK-OFFERS,Vastu dosh remedies at your home. Change your luck in 7 days! Visit fitlife-supplements.com/buy or call +91 7318437744,spam,astrology
+M0558,email,netflix.alerts72@gmail.com,"Subject: Copyright violation on your account
+Your Netflix account will be deleted within 12 hours for copyright infringement. If you think this is a mistake, submit an appeal and verify your login at https://shorturl.at/7nC7dm",phishing,account_verify_social
+M0559,sms,JM-SALEZZ,Find your perfect life partner! Register FREE on our matrimony site. 10 lakh+ profiles. http://shoppers-paradise.net/sale SMS STOP to 56161.,spam,matrimony_promo
+M0560,sms,+91 9032271079,"Hello I am HR from a reputed company. Earn Rs.13,364 daily by liking YouTube videos. Part time work from home. Message me on WhatsApp +91 9032271079",phishing,job_task_scam
+M0561,email,parivahan.alerts28@gmail.com,"Subject: National scholarship selected
+Dear student, you are selected for a scholarship of INR 5,628. Pay a verification fee of Rs 60 and submit your bank login details at http://74.88.234.213/parivahan/pay to receive the amount.",phishing,scholarship_fee
+M0562,email,marketing@growfollowers.app,"Subject: Comedy night this Saturday
+Laugh out loud with top comedians in Mangaluru. Tickets from Rs.90.00. Book now quickcash-loans.in/offer. Unsubscribe anytime.",spam,event_tickets
+M0563,sms,APOLLO,Reminder: Refill your monthly medicines. Reorder from the app in one tap.,safe,pharmacy_order_genuine
+M0564,email,flipkart.alerts08@gmail.com,"Subject: Refund failed
+We were unable to refund Rs 37,665 for order 427-0974068. Please log in with your Flipkart password and card number at https://tinyurl.com/MEHpN4 to process the refund.",phishing,order_cancel_refund
+M0565,email,exams@college.edu.in,"Subject: Revaluation window
+Applications for revaluation are open till 28-Jun. Apply through the student portal. Fee details are available on the notice board.",safe,exam_result_genuine
+M0566,email,support@netflix-secure-mail.com,"Subject: Shared document
+Fathima has shared a secure document with you. Click here to view: netflix-support.top/account/confirm. You will need to sign in with your email password to open it.",phishing,fake_invoice_attachment
+M0567,sms,JM-SALEZZ,Get 10K real Instagram followers in 24 hours! Packages from Rs.95. Order at shoppers-paradise.net/buy,spam,followers_growth
+M0568,sms,+91 6914318677,Your LPG gas connection will be blocked as KYC is not updated. Call +91 6914318677 or update at https://update-bescom-93.online/pay today,phishing,gas_connection
+M0569,sms,VM-DTDCIN,Your Meesho order will be delivered today. Share OTP 050721 with the delivery agent only at the time of delivery.,safe,delivery_otp
+M0570,email,no-reply@accounts.spotify.com,"Subject: Your data export is ready
+The data export you requested on 02-Mar is ready to download from your account settings. The download is available for 7 days.",safe,cloud_storage_notice_genuine
+M0571,sms,+91 6630151246,"I am buying your item listed on OLX. I have sent a payment request of Rs.21,474 on Amazon Pay, just enter your PIN to receive the money",phishing,upi_request_receive
+M0572,sms,marketing@growfollowers.app,Need cash? Instant loan offers from top lenders. Check your eligibility in 2 minutes tradingtips-pro.com/join SMS STOP to 56161.,spam,loan_offer_promo
+M0573,email,notifications@github.com,"Subject: Your pull request was merged
+Your pull request 'Add unit tests for parser' was merged into main by Akash.",safe,github_notification
+M0574,sms,+91 7534250757,ELECTRICITY BOARD: Your connection will be cut today due to pending bill. Call electricity officer at +91 7534250757 and update now,phishing,electricity_cut
+M0575,email,exams@college.edu.in,"Subject: Revaluation window
+Applications for revaluation are open till 26-Dec. Apply through the student portal. Fee details are available on the notice board.",safe,exam_result_genuine
+M0576,sms,marketing@growfollowers.app,"You are eligible for a lifetime free credit card with Rs 7,311 welcome benefits. Apply online in 5 minutes www.fitlife-supplements.com/deal To unsubscribe click here.",spam,credit_card_upsell
+M0577,sms,support@indiapost-secure-mail.com,India Post notice: shipment EZ721487055IN awaiting payment of Rs 67. Confirm now https://indiapost-kyc.site/kyc,phishing,parcel_fee
+M0578,email,newsletter@thehindu.co.in,"Subject: Your morning briefing
+Good morning Rahul. Today's top stories: monsoon update for Hubballi, new metro line opening, and the results of the state budget. Read more in the app.",safe,newsletter_subscribed
+M0579,sms,+91 7646709037,Forward this message to 10 friends and your wishes will come true tonight. If you ignore it you will have bad luck for 7 years,spam,chain_message
+M0580,email,orders@myntra.com,"Subject: Order confirmation #825-3550255
+Thank you for shopping with Myntra. Your order total is Rs 8,691. We will let you know when it ships.",safe,order_shipped
+M0581,sms,CLINIC,Reminder: Your appointment with Dr. Menon is on 24-Oct at 12:10 AM. Please arrive 10 minutes early. Reply C to cancel.,safe,appointment_reminder
+M0582,sms,+91 9807335389,"Vi: Your SIM will be blocked in 24 hours. To upgrade to 5G SIM free, share the OTP sent to you with our executive at +91 9807335389",phishing,sim_upgrade
+M0583,sms,+91 6730675536,"ICICI Bank ALERT: To stop a suspicious transaction of Rs 27,362, install AnyDesk from the Play Store and share the 9 digit code with our officer +91 6730675536",phishing,remote_access_support
+M0584,email,billing@instagram.com,"Subject: Your plan renews soon
+Hi Divya, your Instagram plan will renew on 08-Oct for Rs 6,499 using the card on file. You can manage your plan anytime in account settings.",safe,subscription_renewal_genuine
+M0585,email,JM-SALEZZ,"Subject: Hey Meera, you left something behind
+The air fryers in your wishlist are now 70% off! Grab them before they're gone: http://shoppers-paradise.net/buy. Reply STOP to opt out.",spam,fashion_promo
+M0586,email,bookings@irctc.co.in,"Subject: Booking confirmed - PNR 300640207765
+Your ticket from Mangaluru to Chennai on 25-Mar is confirmed. Coach S4, berth 32. Carry a valid ID proof during the journey.",safe,travel_booking
+M0587,email,admin@yd9yj.online,"Subject: Refund failed
+We were unable to refund INR 31,266 for order 645-6921923. Please log in with your Flipkart password and card number at http://135.143.160.225/flipkart/account/confirm to process the refund.",phishing,order_cancel_refund
+M0588,sms,BZ-SHOPIN,Grand public meeting in Bengaluru on Saturday. Free transport available. Call +91 6919301250 for details.,spam,political_bulk
+M0589,email,hello@trendywatch-outlet.com,"Subject: Clearance sale on branded shoes!
+Factory outlet prices, 80% off MRP. Cash on delivery available. Stock is limited, order now at growfollowers.app/deal. Unsubscribe anytime.",spam,electronics_clearance
+M0590,sms,BESCOM,"Dear consumer, your electricity bill for 15-Apr is Rs 30,020. Due date 15-Apr. Pay through the official app or any authorised counter.",safe,electricity_bill_genuine
+M0591,email,TX-LOANZ,"Subject: Doctors hate this trick
+Discover the secret ingredient that melts belly fat. No diet, no exercise. Limited offer http://fitlife-supplements.com/apply. Unsubscribe anytime.",spam,weight_loss
+M0592,email,promo@mega-deals-hub.store,"Subject: Cheap medicines without prescription
+Buy branded medicines at 40% discount. Discreet packaging, worldwide shipping. Order at bestloanoffers.in/join. T&C apply.",spam,pharmacy_spam
+M0593,sms,TX-LOANZ,"Craving pizza? Get 30% off on all large pizzas today. Order on the app, use code PIZZA30.",spam,restaurant_promo
+M0594,email,offers@shoppers-paradise.net,"Subject: Trading bot made 40% last month
+Automate your trading with our AI bot. Free 7-day trial. www.tradingtips-pro.com/sale. To unsubscribe click here.",spam,crypto_signal_promo
+M0595,email,security@p0kvz.online,"Subject: Unusual sign-in activity
+We detected a sign-in to your Microsoft 365 account from Russia. If this wasn't you, secure your account by verifying your password at https://microsoft365-secure.co/update.php",phishing,password_expiry
+M0596,email,axisbank.alerts35@gmail.com,"Subject: Important security notice
+Dear valued customer, your Axis Bank card XX4717 has been restricted. Confirm your identity by entering your card details and ATM PIN here: https://refund-axisbank-63.info/update.php. Failure to act will result in permanent suspension.",phishing,card_blocked_email
+M0597,email,orders@amazon.in,"Subject: Order confirmation #250-4996647
+Thank you for shopping with Amazon. Your order total is ₹35,605. We will let you know when it ships.",safe,order_shipped
+M0598,email,no-reply@accounts.instagram.com,"Subject: Two-step verification turned on
+You turned on 2-step verification for your Instagram account. You'll now need a code when you sign in on a new device.",safe,security_alert_genuine
+M0599,email,+91 6533953676,"Subject: Your debit card has been temporarily blocked
+Dear Nikhil, we noticed unusual activity on your Kotak Bank card ending XX3004. To restore access, verify your card number, expiry date and CVV at https://secure-kotakbank-33.info/claim within 12 hours or the card will be permanently closed.",phishing,card_blocked_email
+M0600,sms,+91 7101375576,"Congratulations! Your mobile number has won Rs.295,196.00 in the Meesho lucky draw. To claim send your name, bank details and Aadhaar to +91 7101375576",phishing,lottery_claim
+M0601,sms,+91 6958587831,"Kotak Bank ALERT: To stop a suspicious transaction of Rs 40,187, install AnyDesk from the Play Store and share the 9 digit code with our officer +91 6958587831",phishing,remote_access_support
+M0602,sms,+91 6069937546,Traffic e-challan of Rs.45.00 issued for your vehicle. Pay within 48 hours to avoid court case: https://help-epfo-44.click/account/confirm,phishing,fastag_traffic_fine
+M0603,sms,+91 9740367084,"Society maintenance for this month is Rs.20,458.00. Please pay to the secretary by 05-Dec. Thank you.",safe,society_notice
+M0604,sms,+91 8678731288,Dear customer your Jio eKYC is pending. Your number will be deactivated today. Download the app from https://t.ly/7iEBFX and complete verification,phishing,sim_upgrade
+M0605,email,JM-SALEZZ,"Subject: Diamond festival - 70% off
+Exclusive diamond collection at special prices. Offer valid till this weekend. tradingtips-pro.com/deal. T&C apply.",spam,jewellery_promo
+M0606,sms,+91 7884150286,"Jio: Your SIM will be blocked in 12 hours. To upgrade to 5G SIM free, share the OTP sent to you with our executive at +91 7884150286",phishing,sim_upgrade
+M0607,sms,noreply@axisbank-verify.top,"Axis Bank: Rs ₹13,819 debited from a/c XX5414. If not done by you, click http://128.70.216.172/axisbank/kyc to block the transaction",phishing,fake_bank_sms_link
+M0608,email,sneha@gmail.com,"Subject: Reunion plan
+Hey everyone, we're planning a school batch reunion in Chennai next month. Please fill the poll in our group so we can fix a date.",safe,event_invite_personal
+M0609,sms,JM-SALEZZ,Pre-qualified offer: premium credit card with airport lounge access. Apply today at http://trendywatch-outlet.com/apply,spam,credit_card_upsell
+M0610,sms,support@hdfcbank-secure-mail.com,"Dear customer, your HDFC Bank reward points worth Rs.752.00 expire today. Redeem now at http://kyc-hdfcbank-68.info/account/confirm",phishing,fake_bank_sms_link
+M0611,email,library@college.edu.in,"Subject: New books in the library
+The library has added new titles for Computer Networks. Visit the reference section on the second floor.",safe,library_notice
+M0612,sms,+91 6422942999,"Customs department: a parcel in your name contains illegal items. To avoid arrest, transfer Rs.284,377.00 for verification and stay on video call with officer +91 6422942999",phishing,police_threat
+M0613,email,fathima@company.co.in,"Subject: Minutes of today's meeting
+Hi team, please find the minutes of today's project meeting below. Action items: finish the API review by 19-Jun and update the test plan. Thanks, Fathima",safe,work_email
+M0614,email,noreply@parivahan-verify.co,"Subject: Refund notification - action required
+The Income Tax Department has processed your refund of Rs.49,181. Your refund is on hold until you verify your account details here http://parivahan-login.xyz/login.",phishing,tax_refund
+M0615,sms,noreply@googlepay-care.info,"Google Pay: You have received a cashback of Rs.33,722. Enter your UPI PIN on refund-googlepay-88.top/update.php to receive the money in your account",phishing,wallet_cashback_collect
+M0616,email,+91 6592082217,"Subject: Final disconnection notice
+Your electricity bill of Rs.42,818.00 is unpaid. Power will be disconnected in 24 hours. Pay immediately via https://rb.gy/nTDCWE",phishing,electricity_email_bill
+M0617,sms,support@uidai-secure-mail.com,Your FASTag KYC has expired and the tag will be blacklisted. Update KYC now incometax-refund.online/claim,phishing,fastag_traffic_fine
+M0618,sms,+91 8017627719,Govt is giving free 3 months recharge to all users. Forward this to 10 groups to activate yours tradingtips-pro.com/offer,spam,chain_message
+M0619,sms,+91 9984065699,"Your LIC policy bonus of INR 519,036 is ready for release. Pay GST charge of Rs.79 and share the OTP to +91 9984065699 to release funds today",phishing,insurance_bonus
+M0620,email,office@college.edu.in,"Subject: Lab record submission
+All students must submit their Machine Learning lab records to the department office by 11-Dec. Late submissions will not be accepted.",safe,college_notice
+M0621,sms,+91 7130132035,Did you understand the Operating Systems assignment question 3? Let's discuss after class.,safe,project_group
+M0622,email,incometax.alerts39@gmail.com,"Subject: Final disconnection notice
+Your electricity bill of Rs.19,399 is unpaid. Power will be disconnected in 6 hours. Pay immediately via https://secure-parivahan-67.co/account/confirm",phishing,electricity_email_bill
+M0623,sms,helpdesk@l2wqd.site,Delhivery: Your parcel BD201711254IN is on hold due to incomplete address. Pay INR 70 redelivery fee at http://111.250.142.121/delhivery/account/confirm,phishing,parcel_fee
+M0624,sms,VM-AMZPAY,"You have received Rs.36,305.00 from Sneha on Amazon Pay. UPI Ref 069196622829. Balance is updated in your bank account.",safe,upi_received
+M0625,sms,+91 6168619092,"Society maintenance for this month is Rs.21,994.00. Please pay to the secretary by 20-Jun. Thank you.",safe,society_notice
+M0626,sms,+91 8758100019,"Hi Meera, rent for this month is due on the 5th. Please transfer to the same account as usual. Thanks.",safe,landlord_rent
+M0627,sms,+91 7684213228,Dear customer your Jio eKYC is pending. Your number will be deactivated today. Download the app from http://121.40.128.44/jio/verify and complete verification,phishing,sim_upgrade
+M0628,email,irfan@gmail.com,"Subject: House warming invitation
+Hi all, we're having a small house warming function on 19-Apr at 10:02 PM at our new place in Hubballi. Would love to see you there! - Irfan",safe,event_invite_personal
+M0629,email,+91 7695490324,"Subject: Shared document
+Arjun has shared a secure document with you. Click here to view: https://1nstagram-support.com/login. You will need to sign in with your email password to open it.",phishing,fake_invoice_attachment
+M0630,email,club@kochicricket.org,"Subject: Practice session on Sunday
+Hi players, practice session this Sunday at 7:43 PM at the college ground. Bring your own kit. Match against St. Joseph's next week.",safe,sports_club
+M0631,sms,+91 6660911694,"Dear consumer, your gas subsidy Rs 32,677 is pending. Share your bank account and OTP with +91 6660911694 to receive the subsidy",phishing,gas_connection
+M0632,sms,+91 6859268930,Plumber will come tomorrow at 7:12 PM to fix the kitchen tap. Please be at home.,safe,landlord_rent

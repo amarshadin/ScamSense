@@ -1,0 +1,316 @@
+# ScamSense indicator catalogue
+# --------------------------------------------------------------------------
+# Each [[indicator]] is one piece of evidence the agent can observe.
+#   id        unique key (also used by detectors written in Python)
+#   supports  the class the evidence points to: "phishing", "spam" or "safe"
+#   weight    log-odds contribution added to that class during fusion
+#             (0.5 = weak hint, 1.0 = moderate, 2.0+ = strong)
+#   severity  info | warning | critical  ("critical" never allows a Safe verdict)
+#   patterns  case-insensitive regular expressions applied to the message text
+#             (indicators without patterns are computed in core/indicators.py)
+#   unless    optional regexes; a match is ignored if one appears near it
+#   explain   sentence shown to the user when the indicator fires
+# Patterns are written to match *requests* ("share the OTP") and not warnings
+# ("do not share the OTP"), see the negation guard in core/indicators.py.
+
+# ---------------------------------------------------------------- credentials
+[[indicator]]
+id = "asks_secret_code"
+title = "Asks for an OTP, PIN, CVV or recovery phrase"
+supports = "phishing"
+weight = 2.6
+severity = "critical"
+patterns = [
+  '\b(share|send|tell|forward|reply with|provide|enter|give)\b[^.!?\n]{0,40}\b(otp|one time password|pin|upi pin|atm pin|cvv|verification code|6 digit code|code you received|recovery phrase|seed phrase)\b',
+  '\b(otp|code)\b[^.!?\n]{0,30}\b(to (our|the) (officer|executive|agent|manager)|to receive|to redeem|to claim|to release)\b',
+  '\b(12-word|recovery phrase|seed phrase)\b',
+]
+# Sharing a delivery or ride OTP with the person standing in front of you is normal.
+unless = ['delivery (agent|associate|executive|partner)', '\bdriver\b', 'only after', 'at the time of delivery']
+explain = "Banks, wallets and services never ask you to share an OTP, PIN, CVV or recovery phrase."
+
+[[indicator]]
+id = "asks_credentials"
+title = "Asks for a password or card details"
+supports = "phishing"
+weight = 2.2
+severity = "critical"
+patterns = [
+  '\b(verify|confirm|enter|submit|re-enter|update|provide)\b[^.!?\n]{0,50}\b(password|card details|card number|net ?banking|login details|user id|bank login|payment information|account number)\b',
+  '\bsign in with (your )?(work )?(email|microsoft|google)?[^.!?\n]{0,20}(password|credentials)\b',
+  '\b(card number|expiry date)\b[^.!?\n]{0,30}\b(cvv|pin)\b',
+]
+explain = "The message asks you to type a password or card details, a common way to steal accounts."
+
+[[indicator]]
+id = "asks_identity_docs"
+title = "Requests Aadhaar, PAN or bank details"
+supports = "phishing"
+weight = 1.4
+severity = "warning"
+patterns = [
+  '\b(send|share|submit|provide)\b[^.!?\n]{0,40}\b(aadhaar|pan|bank details|account details|ifsc)\b',
+]
+explain = "Identity documents and bank details shared over chat can be misused for fraud."
+
+# ---------------------------------------------------------------- pressure
+[[indicator]]
+id = "threat_of_loss"
+title = "Threatens suspension, blocking or penalty"
+supports = "phishing"
+weight = 1.3
+severity = "warning"
+patterns = [
+  '\b(account|a/c|card|number|sim|connection|power|electricity|service|wallet|kyc|pan|aadhaar|membership|subscription|registration|hall ticket|tag|netbanking|mailbox|profile)\b[^.!?\n]{0,30}\b(will be|has been|is|are|getting) (suspended|blocked|deactivated|disconnected|terminated|closed|deleted|blacklisted|locked|restricted|cancelled|cut|frozen|expired)\b',
+  '\b(account|wallet|card|sim|number)\b[^.!?\n]{0,20}\b(blocked|suspended|frozen|locked)\b',
+  '\b(suspended|blocked|deactivated) (today|within|in \d+)\b',
+  '\b(avoid|to stop) (penalty|arrest|court case|legal action|digital arrest|suspension|disconnection)\b',
+  '\b(digital arrest|arrest warrant|case has been registered)\b',
+]
+explain = "Scammers create fear (blocked account, cut power, legal action) so you act before thinking."
+
+[[indicator]]
+id = "deadline_pressure"
+title = "Extreme urgency or short deadline"
+supports = "phishing"
+weight = 0.9
+severity = "info"
+patterns = [
+  '\bwithin \d+ ?(hours|hrs|minutes|mins)\b',
+  '\b(immediately|urgently|right now|act now|as soon as possible|asap)\b',
+  '\b(urgent|final notice|last warning|action required)\b',
+]
+explain = "Short deadlines are used to rush you. Genuine organisations give you time."
+
+[[indicator]]
+id = "secrecy_request"
+title = "Asks you to keep it secret or avoid calling"
+supports = "phishing"
+weight = 1.2
+severity = "warning"
+patterns = [
+  "\\b(keep (this|it) (confidential|secret|between us)|don'?t tell anyone|do not tell anyone|don'?t call me|reply here only|stay on (the )?video call)\\b",
+]
+explain = "Requests for secrecy stop you from checking with someone you trust."
+
+# ---------------------------------------------------------------- money lures
+[[indicator]]
+id = "advance_fee"
+title = "Pay a small fee to receive money or a prize"
+supports = "phishing"
+weight = 1.8
+severity = "critical"
+patterns = [
+  '\b(pay|transfer|deposit)\b[^.!?\n]{0,40}\b(processing (fee|charge)|registration fee|security deposit|verification fee|gst charge|late fee|redelivery fee|customs|duty|fine|penalty)\b',
+  '\b(processing fee|registration fee|security deposit|verification fee)\b',
+]
+explain = "Paying a fee to unlock a prize, loan, job or parcel is the classic advance-fee scam."
+
+[[indicator]]
+id = "prize_lure"
+title = "Unexpected prize, lottery or cashback"
+supports = "phishing"
+weight = 1.1
+severity = "warning"
+patterns = [
+  '\b(you have won|you are the lucky winner|lucky draw|lottery|claim your (prize|reward)|won rs|won inr|cashback of)\b',
+]
+explain = "Prizes you never entered for are almost always bait."
+
+[[indicator]]
+id = "receive_money_pin"
+title = "Says you must enter a PIN to receive money"
+supports = "phishing"
+weight = 2.4
+severity = "critical"
+patterns = [
+  '\b(enter|approve)\b[^.!?\n]{0,40}\b(pin|request)\b[^.!?\n]{0,30}\b(receive|claim|get)\b',
+  '\bscan the qr code\b',
+]
+explain = "A UPI PIN is only ever needed to SEND money, never to receive it."
+
+[[indicator]]
+id = "too_good_returns"
+title = "Guaranteed or unrealistic returns"
+supports = "phishing"
+weight = 1.4
+severity = "warning"
+patterns = [
+  '\bguaranteed\b[^.!?\n]{0,30}\b(returns?|gains|profit|income)\b',
+  '\b(double your|\d{3}% returns?|return double)\b',
+  '\bearn\b[^.!?\n]{0,25}\b(daily|per day|per week)\b',
+]
+explain = "Guaranteed high returns and easy daily income are typical investment and task scams."
+
+[[indicator]]
+id = "gift_card_or_wire"
+title = "Asks for gift cards or an urgent transfer"
+supports = "phishing"
+weight = 1.6
+severity = "warning"
+patterns = [
+  '\bgift cards?\b[\s\S]{0,140}\bcodes?\b',
+  '\b(urgent )?wire transfer\b',
+  '\bsend\b[^.!?\n]{0,20}\bto this account\b',
+]
+explain = "Requests for gift-card codes or unexpected transfers are business-email-compromise tricks."
+
+# ---------------------------------------------------------------- impersonation / tech
+[[indicator]]
+id = "remote_access_app"
+title = "Asks you to install a remote-access app"
+supports = "phishing"
+weight = 2.3
+severity = "critical"
+patterns = ['\b(anydesk|teamviewer|quicksupport|rustdesk|screen ?share)\b']
+explain = "Remote-access apps give a stranger full control of your phone or computer."
+
+[[indicator]]
+id = "risky_attachment"
+title = "Mentions a risky attachment (zip, html, macros)"
+supports = "phishing"
+weight = 1.5
+severity = "warning"
+patterns = [
+  '\b\w+\.(zip|rar|html?|exe|scr|iso|apk)\b',
+  '\benable (macros|editing|content)\b',
+]
+explain = "Archives, HTML files and macro documents are common ways to deliver malware."
+
+[[indicator]]
+id = "callback_number"
+title = "Asks you to call or WhatsApp a personal number"
+supports = "phishing"
+weight = 0.8
+severity = "info"
+patterns = [
+  '\b(call|contact|whatsapp|message)\b[^.!?\n]{0,40}(\+91[ -]?)?[6-9]\d{9}\b',
+]
+explain = "Official organisations use published helplines, not personal mobile numbers."
+
+# ---------------------------------------------------------------- computed (core/indicators.py)
+[[indicator]]
+id = "ip_address_link"
+title = "Link points to a raw IP address"
+supports = "phishing"
+weight = 2.0
+severity = "critical"
+explain = "Legitimate websites use domain names. Links to bare IP addresses hide who runs the site."
+
+[[indicator]]
+id = "lookalike_domain"
+title = "Link imitates a known brand's domain"
+supports = "phishing"
+weight = 2.4
+severity = "critical"
+explain = "The link uses a brand name or a near-copy of it, but it is not that brand's real website."
+
+[[indicator]]
+id = "shortened_link"
+title = "Shortened link hides the destination"
+supports = "phishing"
+weight = 0.9
+severity = "warning"
+explain = "URL shorteners hide where a link really goes."
+
+[[indicator]]
+id = "risky_tld"
+title = "Link uses a high-risk domain ending"
+supports = "phishing"
+weight = 0.8
+severity = "info"
+explain = "Endings such as .xyz, .top or .click are cheap and often used for throw-away scam sites."
+
+[[indicator]]
+id = "insecure_link"
+title = "Link does not use HTTPS"
+supports = "phishing"
+weight = 0.4
+severity = "info"
+explain = "The link uses plain http, so anything you type can be read in transit."
+
+[[indicator]]
+id = "brand_sender_mismatch"
+title = "Claims to be a brand but sent from another address"
+supports = "phishing"
+weight = 1.6
+severity = "warning"
+explain = "The message names a bank or company, but the sender address does not belong to it."
+
+[[indicator]]
+id = "personal_number_sender"
+title = "Official-sounding message from a personal mobile number"
+supports = "phishing"
+weight = 0.7
+severity = "info"
+explain = "Banks, couriers and government services send SMS from registered headers, not 10-digit mobiles."
+
+[[indicator]]
+id = "official_sender"
+title = "Sent from a verified domain or SMS header"
+supports = "safe"
+weight = 1.5
+severity = "info"
+explain = "The sender matches a known official domain or registered SMS header."
+
+[[indicator]]
+id = "only_official_links"
+title = "All links point to known official domains"
+supports = "safe"
+weight = 0.6
+severity = "info"
+explain = "Every link in the message belongs to a known, official website."
+
+# ---------------------------------------------------------------- spam
+[[indicator]]
+id = "marketing_language"
+title = "Promotional sales language"
+supports = "spam"
+weight = 1.1
+severity = "info"
+patterns = [
+  '\b(\d{2}% off|flat \d{2}%|buy 1 get 1|bogo|mega sale|clearance|limited (stock|offer|period)|offer ends|coupon|use code|free shipping|discount|early bird|best prices?)\b',
+]
+explain = "Discounts, coupons and limited offers are typical of bulk marketing."
+
+[[indicator]]
+id = "opt_out_footer"
+title = "Bulk-mail opt-out footer"
+supports = "spam"
+weight = 1.0
+severity = "info"
+patterns = ['\b(unsubscribe|reply stop|sms stop|opt out|t&c apply)\b']
+explain = "An unsubscribe or STOP footer shows a bulk marketing message."
+
+[[indicator]]
+id = "spam_topics"
+title = "Common spam topic"
+supports = "spam"
+weight = 0.8
+severity = "info"
+patterns = [
+  '\b(weight loss|burns? fat|belly fat|followers|subscribers|astrologer|vastu|casino|betting|free spins|crorepati|passive income|be your own boss|no prescription|seo|page 1 of google)\b',
+]
+explain = "Weight loss, followers, betting and get-rich topics are common in unsolicited bulk messages."
+
+[[indicator]]
+id = "shouting"
+title = "Excessive capitals or exclamation marks"
+supports = "spam"
+weight = 0.5
+severity = "info"
+explain = "Heavy use of CAPITALS and !!! is a common attention-grabbing spam style."
+
+# ---------------------------------------------------------------- reassuring
+[[indicator]]
+id = "safety_advice"
+title = "Contains standard safety advice"
+supports = "safe"
+weight = 0.7
+severity = "info"
+patterns = [
+  "\\b(do not|don'?t|never) share (this|your)? ?(otp|code|pin)\\b",
+  '\b(bank|we) (will )?never ask(s)? for\b',
+  "\\bif (this was you|you made this request|you did this), (you don'?t need to|no action)\\b",
+]
+explain = "The message warns you not to share codes, which genuine alerts usually do."

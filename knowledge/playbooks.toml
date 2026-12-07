@@ -1,0 +1,57 @@
+# Advice the agent gives for each verdict, plus extra tips for specific indicators.
+
+[verdict.safe]
+headline = "No signs of spam or phishing were found."
+actions = [
+  "You can read and reply as normal.",
+  "Still open links by typing the address yourself or using the official app when money or logins are involved.",
+]
+
+[verdict.spam]
+headline = "This looks like unsolicited promotional or bulk messaging."
+actions = [
+  "Ignore or delete it. There is no need to reply.",
+  "Use the unsubscribe option only if the sender is a company you recognise; otherwise just mark it as spam.",
+  "For promotional SMS in India, register your number on the National Customer Preference Register (DND) by sending START 0 to 1909.",
+  "Block the sender in your messaging or email app.",
+]
+
+[verdict.phishing]
+headline = "This message shows strong signs of phishing or fraud."
+actions = [
+  "Do not click any link, open attachments, call the number or reply.",
+  "Never share OTPs, PINs, passwords, CVV or card numbers. No genuine organisation asks for them.",
+  "If you want to check, contact the organisation through its official app, website or the number printed on your card.",
+  "Report it at sancharsaathi.gov.in (Chakshu) and delete the message.",
+  "If you already shared details or lost money, call the 1930 cyber-fraud helpline or report at cybercrime.gov.in immediately, and inform your bank.",
+]
+
+[verdict.review]
+headline = "Some warning signs were found, but the evidence is not conclusive."
+actions = [
+  "Do not act on the message yet.",
+  "Verify it independently: open the official app or website yourself, or call a number you already trust.",
+  "Do not use links or phone numbers given in the message for verification.",
+  "If it turns out to be fake, report it at sancharsaathi.gov.in (Chakshu).",
+]
+
+[verdict.insufficient]
+headline = "There is not enough text to judge this message reliably."
+actions = [
+  "Paste the complete message, including any links and the sender name or number.",
+  "For emails, include the subject line and the sender address.",
+]
+
+[tips]
+asks_secret_code = "An OTP authorises a transaction. Whoever has it can move your money."
+asks_credentials = "Log in only through the official app or a bookmarked address, never through a link in a message."
+receive_money_pin = "Entering a UPI PIN always sends money out of your account."
+remote_access_app = "If you installed a remote-access app on someone's request, uninstall it and change your banking passwords."
+lookalike_domain = "Compare the link letter by letter with the real website: scammers swap o/0 and l/1 or add words like -secure or -kyc."
+ip_address_link = "A link made only of numbers is not an official website."
+shortened_link = "You can preview a short link with an unshortening service before opening it, or simply avoid it."
+advance_fee = "Real prizes, loans and refunds never require you to pay first."
+gift_card_or_wire = "Confirm unusual payment requests from managers or relatives by calling them on a known number."
+brand_sender_mismatch = "Check the full sender address, not just the display name."
+risky_attachment = "Do not open unexpected archives, HTML files or documents that ask you to enable macros."
+threat_of_loss = "Accounts are not blocked by SMS. Check the official app if you are worried."

@@ -1,0 +1,74 @@
+# Known official domains and SMS headers. Used to detect lookalike links and
+# brand/sender mismatches. Add your own organisation's domains here.
+
+[brands]
+sbi        = ["sbi.co.in", "onlinesbi.sbi", "sbi.bank.in"]
+hdfc       = ["hdfcbank.com", "hdfc.bank.in"]
+icici      = ["icicibank.com", "icici.bank.in"]
+axis       = ["axisbank.com", "axis.bank.in"]
+canara     = ["canarabank.com", "canarabank.bank.in"]
+kotak      = ["kotak.com", "kotak.bank.in"]
+paytm      = ["paytm.com"]
+phonepe    = ["phonepe.com"]
+gpay       = ["pay.google.com", "google.com"]
+amazon     = ["amazon.in", "amazon.com"]
+flipkart   = ["flipkart.com"]
+myntra     = ["myntra.com"]
+meesho     = ["meesho.com"]
+nykaa      = ["nykaa.com"]
+indiapost  = ["indiapost.gov.in"]
+bluedart   = ["bluedart.com"]
+delhivery  = ["delhivery.com"]
+dtdc       = ["dtdc.in", "dtdc.com"]
+netflix    = ["netflix.com"]
+microsoft  = ["microsoft.com", "office.com", "live.com", "outlook.com"]
+apple      = ["apple.com", "icloud.com"]
+instagram  = ["instagram.com"]
+linkedin   = ["linkedin.com"]
+google     = ["google.com", "gmail.com", "youtube.com"]
+spotify    = ["spotify.com"]
+paypal     = ["paypal.com"]
+incometax  = ["incometax.gov.in"]
+uidai      = ["uidai.gov.in"]
+epfo       = ["epfindia.gov.in"]
+parivahan  = ["parivahan.gov.in"]
+jio        = ["jio.com"]
+airtel     = ["airtel.in"]
+irctc      = ["irctc.co.in"]
+github     = ["github.com"]
+
+# Brand words that, when they appear in the message text, mean the message
+# claims to come from that brand (key = word in text, value = brand key above).
+[mentions]
+"sbi" = "sbi"
+"hdfc" = "hdfc"
+"icici" = "icici"
+"axis bank" = "axis"
+"canara" = "canara"
+"kotak" = "kotak"
+"paytm" = "paytm"
+"phonepe" = "phonepe"
+"amazon" = "amazon"
+"flipkart" = "flipkart"
+"india post" = "indiapost"
+"netflix" = "netflix"
+"microsoft" = "microsoft"
+"apple id" = "apple"
+"instagram" = "instagram"
+"linkedin" = "linkedin"
+"paypal" = "paypal"
+"income tax" = "incometax"
+"uidai" = "uidai"
+
+[general]
+# Free webmail providers: fine for people, suspicious for "official" notices.
+webmail = ["gmail.com", "yahoo.com", "outlook.com", "hotmail.com", "rediffmail.com", "proton.me"]
+shorteners = ["bit.ly", "tinyurl.com", "cutt.ly", "rb.gy", "is.gd", "t.ly", "shorturl.at", "goo.gl", "ow.ly", "tiny.cc"]
+risky_tlds = ["xyz", "top", "online", "info", "click", "live", "shop", "site", "support", "buzz", "rest", "icu", "cfd", "sbs", "co"]
+# Domains that are institutional (education / government / company) for the sender check.
+institutional_suffixes = [".gov.in", ".nic.in", ".edu.in", ".ac.in", ".edu", ".co.in", ".org"]
+# Registered SMS sender-ID headers (after the 2-letter operator prefix, e.g. VM-HDFCBK).
+sms_headers = ["SBIINB", "SBIPSG", "HDFCBK", "ICICIB", "AXISBK", "CANBNK", "KOTAKB", "PAYTMB", "PHONPE",
+               "GPAYIN", "AMZPAY", "INDPST", "BLUDRT", "DLVERY", "DTDCIN", "EKARTL", "UIDAIG", "PSKIND",
+               "ITDEFL", "JIOINF", "AIRTEL", "VIINFO", "BSNLIN", "BESCOM", "ZOMATO", "UBER", "APOLLO",
+               "LABTST", "CLINIC"]
